@@ -12,17 +12,17 @@ export const metadata: Metadata = {
     canonical: '/blog',
   },
   openGraph: {
-    title: 'The DROP. Journal | Hydration & Sustainability Guides',
+    title: 'The Rawous. Journal | Hydration & Sustainability Guides',
     description: 'Explore insights on sustainable packaging, aluminium recycling in India, functional water benefits, and premium hydration guides.',
-    siteName: 'DROP.',
+    siteName: 'Rawous.',
     locale: 'en_IN',
-    url: 'https://www.dropwater.in/blog',
+    url: 'https://rawous.com/blog',
     type: 'website',
     images: ['/assets/new-can-2.png'],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'The DROP. Journal | Hydration & Sustainability Guides',
+    title: 'The Rawous. Journal | Hydration & Sustainability Guides',
     description: 'Explore insights on sustainable packaging, aluminium recycling in India, functional water benefits, and premium hydration guides.',
     images: ['/assets/new-can-2.png'],
   },
@@ -73,7 +73,7 @@ export default function BlogPage() {
             className="text-4xl sm:text-5xl md:text-7xl font-black tracking-tighter uppercase mb-6"
             style={{ fontFamily: '"Anton", "Bebas Neue", "Druk Condensed", Impact, sans-serif' }}
           >
-            The DROP. Journal
+            The Rawous. Journal
           </h1>
           <p className="text-white/60 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
             Discover the facts about aluminium recycling, functional hydration, and how canned water is 

@@ -5,7 +5,7 @@ export async function GET() {
   const requestId = generateRequestId();
   return sendSuccess(
     { status: 'healthy', uptime: process.uptime() },
-    'DROP API is healthy.',
+    'Rawous API is healthy.',
     requestId
   );
 }

@@ -34,7 +34,7 @@ export async function POST(req: NextRequest) {
       // Fake successful response to reject spam silently
       return sendSuccess(
         { email: data.email },
-        'Thank you for reaching out to DROP. We have received your enquiry and will contact you shortly.',
+        'Thank you for reaching out to Rawous. We have received your enquiry and will contact you shortly.',
         requestId,
         201
       );
@@ -55,7 +55,7 @@ export async function POST(req: NextRequest) {
 
     return sendSuccess(
       { id: enquiry.id, businessName: enquiry.businessName },
-      'Thank you for reaching out to DROP. We have received your enquiry and will contact you shortly.',
+      'Thank you for reaching out to Rawous. We have received your enquiry and will contact you shortly.',
       requestId,
       201
     );

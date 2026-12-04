@@ -34,7 +34,7 @@ export async function POST(req: NextRequest) {
       // Fake successful response to reject spam silently
       return sendSuccess(
         { email: data.email },
-        'Thank you for joining the DROP waitlist. We will contact you when the first batch is ready.',
+        'Thank you for joining the Rawous waitlist. We will contact you when the first batch is ready.',
         requestId,
         201
       );
@@ -53,7 +53,7 @@ export async function POST(req: NextRequest) {
     });
 
     const responseMessage = isNew
-      ? 'Thank you for joining the DROP waitlist. We will contact you when the first batch is ready.'
+      ? 'Thank you for joining the Rawous waitlist. We will contact you when the first batch is ready.'
       : 'You are already registered on our waitlist. We will keep you updated!';
 
     return sendSuccess(

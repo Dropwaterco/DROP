@@ -33,7 +33,7 @@ const ARTICLES_DATA: Record<string, Article> = {
           Every year, millions of tons of plastic water bottles end up in landfills, rivers, and oceans. Despite global recycling efforts, only a small fraction of plastic is recycled, and the rest degrades over centuries into harmful microplastics.
         </p>
         <p>
-          At DROP., we believe that the solution isn&apos;t just better recycling habits; it&apos;s changing the vessel itself. That&apos;s why we package our premium still and functional water in 100% recyclable aluminium cans. Here&apos;s why aluminium is the sustainable alternative we need.
+          At Rawous, we believe that the solution isn&apos;t just better recycling habits; it&apos;s changing the vessel itself. That&apos;s why we package our premium still and functional water in 100% recyclable aluminium cans. Here&apos;s why aluminium is the sustainable alternative we need.
         </p>
 
         <h2 className="text-2xl font-bold text-white uppercase mt-10 mb-4" style={{ fontFamily: '"Anton", sans-serif' }}>
@@ -43,7 +43,7 @@ const ARTICLES_DATA: Record<string, Article> = {
           Unlike plastic, which downgrades in quality each time it is recycled (and can typically only be recycled once or twice before becoming unusable waste), aluminium is infinitely recyclable. It does not lose its structural integrity during the recycling process.
         </p>
         <p>
-          This means that a DROP. can today can be melted down and turned into a brand-new aluminium can within 60 days, repeatedly, forever. In fact, nearly 75% of all aluminium ever produced is still in active use today!
+          This means that a Rawous. can today can be melted down and turned into a brand-new aluminium can within 60 days, repeatedly, forever. In fact, nearly 75% of all aluminium ever produced is still in active use today!
         </p>
 
         <h2 className="text-2xl font-bold text-white uppercase mt-10 mb-4" style={{ fontFamily: '"Anton", sans-serif' }}>
@@ -97,7 +97,7 @@ const ARTICLES_DATA: Record<string, Article> = {
           For athletes and fitness enthusiasts, standard water is sometimes not enough to replenish what is lost during sweat. Active exercise expels critical salts like sodium, potassium, and magnesium. 
         </p>
         <p>
-          Our DROP. Athlete Edition functional water is packed with trace minerals and higher electrolyte concentrations to accelerate muscle recovery, prevent cramping, and optimize cellular hydration.
+          Our Rawous. Athlete Edition functional water is packed with trace minerals and higher electrolyte concentrations to accelerate muscle recovery, prevent cramping, and optimize cellular hydration.
         </p>
 
         <h2 className="text-2xl font-bold text-white uppercase mt-10 mb-4" style={{ fontFamily: '"Anton", sans-serif' }}>
@@ -112,7 +112,7 @@ const ARTICLES_DATA: Record<string, Article> = {
         </ul>
 
         <p>
-          By keeping functional water free from added sugars, artificial sweeteners, and coloring, DROP. provides a clean, premium alternative to sugary sports drinks.
+          By keeping functional water free from added sugars, artificial sweeteners, and coloring, Rawous. provides a clean, premium alternative to sugary sports drinks.
         </p>
       </div>
     ),
@@ -131,7 +131,7 @@ const ARTICLES_DATA: Record<string, Article> = {
           For centuries, traditional wellness systems across Asia have used cloves (Syzygium aromaticum) as a natural remedy. From digestion to oral care, cloves are rich in eugenol, a compound known for its strong antioxidant and anti-inflammatory properties.
         </p>
         <p>
-          At DROP., we have modernised this ancient secret by creating DROP Clove Water—a premium, sugar-free functional water infused with organic clove extracts, served cold in infinitely recyclable aluminium cans.
+          At Rawous, we have modernised this ancient secret by creating Rawous Clove Water—a premium, sugar-free functional water infused with organic clove extracts, served cold in infinitely recyclable aluminium cans.
         </p>
 
         <h2 className="text-2xl font-bold text-white uppercase mt-10 mb-4" style={{ fontFamily: '"Anton", sans-serif' }}>
@@ -153,7 +153,7 @@ const ARTICLES_DATA: Record<string, Article> = {
         </blockquote>
 
         <p>
-          Join our waitlist today to be among the first to experience the aromatic, restoring benefits of DROP Clove Water.
+          Join our waitlist today to be among the first to experience the aromatic, restoring benefits of Rawous Clove Water.
         </p>
       </div>
     ),
@@ -180,19 +180,19 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       canonical: `/blog/${slug}`,
     },
     openGraph: {
-      title: `${article.title} | DROP.`,
+      title: `${article.title} | Rawous.`,
       description: article.metaDescription,
       type: 'article',
-      siteName: 'DROP.',
+      siteName: 'Rawous.',
       locale: 'en_IN',
-      url: `https://www.dropwater.in/blog/${slug}`,
+      url: `https://rawous.com/blog/${slug}`,
       publishedTime: article.datePublished,
-      authors: ['DROP. Editorial Team'],
+      authors: ['Rawous Editorial Team'],
       images: [article.image],
     },
     twitter: {
       card: 'summary_large_image',
-      title: `${article.title} | DROP.`,
+      title: `${article.title} | Rawous.`,
       description: article.metaDescription,
       images: [article.image],
     },
@@ -207,8 +207,8 @@ export default async function ArticlePage({ params }: Props) {
     notFound();
   }
 
-  const articleUrl = `https://www.dropwater.in/blog/${slug}`;
-  const articleImage = new URL(article.image, 'https://www.dropwater.in').toString();
+  const articleUrl = `https://rawous.com/blog/${slug}`;
+  const articleImage = new URL(article.image, 'https://rawous.com').toString();
   const blogPostingJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'BlogPosting',
@@ -216,7 +216,7 @@ export default async function ArticlePage({ params }: Props) {
     datePublished: article.datePublished,
     author: {
       '@type': 'Organization',
-      name: 'DROP. Editorial Team',
+      name: 'Rawous Editorial Team',
     },
     image: articleImage,
     mainEntityOfPage: {
@@ -225,11 +225,11 @@ export default async function ArticlePage({ params }: Props) {
     },
     publisher: {
       '@type': 'Organization',
-      name: 'DROP.',
-      url: 'https://www.dropwater.in',
+      name: 'Rawous.',
+      url: 'https://rawous.com',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://www.dropwater.in/assets/new-can-2.png',
+        url: 'https://rawous.com/assets/new-can-2.png',
       },
     },
   };
@@ -284,7 +284,7 @@ export default async function ArticlePage({ params }: Props) {
               <User className="w-4 h-4 text-white/60" />
             </div>
             <div className="text-xs">
-              <p className="font-bold text-white/80">DROP. Editorial Team</p>
+              <p className="font-bold text-white/80">Rawous Editorial Team</p>
               <p className="text-white/40 uppercase tracking-widest font-semibold mt-0.5">Written for People</p>
             </div>
           </div>

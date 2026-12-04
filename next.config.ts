@@ -8,6 +8,14 @@ const nextConfig: NextConfig = {
     deviceSizes: [640, 750, 828, 1080, 1200, 1920],
     imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
   },
+  async redirects() {
+    return ['dropwater.in', 'www.dropwater.in', 'www.rawous.com'].map((host) => ({
+      source: '/:path*',
+      has: [{ type: 'host' as const, value: host }],
+      destination: 'https://rawous.com/:path*',
+      permanent: true,
+    }));
+  },
   async headers() {
     return [
       {
