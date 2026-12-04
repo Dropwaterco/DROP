@@ -43,7 +43,7 @@ export function AthleteCanVideo({ active }: { active: boolean }) {
       <div className="relative h-[88%] max-w-full aspect-[9/14]">
           <Image
             src="/videos/athlete-can-poster.png"
-            alt="DROP athlete edition aluminium water can"
+            alt="Rawous athlete edition aluminium water can"
             fill
             unoptimized
             draggable={false}

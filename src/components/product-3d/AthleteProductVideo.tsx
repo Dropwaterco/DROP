@@ -47,10 +47,18 @@ export function ProductVideo({ src, poster, name }: { src: string; poster: strin
 
   return (
     <div ref={containerRef} className="absolute inset-0 flex items-center justify-center select-none">
-      <div className="relative h-full max-w-full aspect-[9/14]">
+      <div
+        className="relative h-full max-w-full aspect-[9/14]"
+        style={{
+          maskImage: 'linear-gradient(to right, transparent, black 18%, black 82%, transparent), linear-gradient(to bottom, transparent, black 10%, black 92%, transparent)',
+          maskComposite: 'intersect',
+          WebkitMaskImage: 'linear-gradient(to right, transparent, black 18%, black 82%, transparent), linear-gradient(to bottom, transparent, black 10%, black 92%, transparent)',
+          WebkitMaskComposite: 'source-in',
+        }}
+      >
         <Image
           src={poster}
-          alt={`DROP ${name.toLowerCase()} aluminium water can`}
+          alt={`Rawous ${name.toLowerCase()} aluminium water can`}
           fill
           sizes="(max-width: 767px) 280px, 440px"
           quality={90}
