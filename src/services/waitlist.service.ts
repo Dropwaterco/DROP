@@ -20,7 +20,7 @@ export class WaitlistService {
 
     return {
       success: true,
-      message: "You're on the list. We'll reach out when DROP. is ready.",
+      message: "You're on the list. We'll reach out when Rawous. is ready.",
       status: 201,
     };
   }

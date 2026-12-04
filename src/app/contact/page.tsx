@@ -6,23 +6,23 @@ import Footer from '@/components/Footer';
 
 export const metadata: Metadata = {
   title: 'For Business',
-  description: 'Offer your guests a premium hydration experience. Partner with DROP for luxury canned water in your café, gym, or hotel.',
+  description: 'Offer your guests a premium hydration experience. Partner with Rawous for luxury canned water in your café, gym, or hotel.',
   alternates: {
-    canonical: 'https://www.dropwater.in/contact',
+    canonical: 'https://rawous.com/contact',
   },
   openGraph: {
-    title: 'Partner With DROP. | For Business',
-    description: 'Partner with DROP. to bring premium recyclable canned water to your café, gym, hotel, or hospitality venue.',
-    siteName: 'DROP.',
+    title: 'Partner With Rawous. | For Business',
+    description: 'Partner with Rawous. to bring premium recyclable canned water to your café, gym, hotel, or hospitality venue.',
+    siteName: 'Rawous.',
     locale: 'en_IN',
-    url: 'https://www.dropwater.in/contact',
+    url: 'https://rawous.com/contact',
     type: 'website',
     images: ['/assets/new-can-2.png'],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Partner With DROP. | For Business',
-    description: 'Partner with DROP. to bring premium recyclable canned water to your café, gym, hotel, or hospitality venue.',
+    title: 'Partner With Rawous. | For Business',
+    description: 'Partner with Rawous. to bring premium recyclable canned water to your café, gym, hotel, or hospitality venue.',
     images: ['/assets/new-can-2.png'],
   },
 };

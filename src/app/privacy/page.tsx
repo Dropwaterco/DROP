@@ -1,9 +1,10 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
+import Footer from '@/components/Footer';
 
 export const metadata: Metadata = {
   title: 'Privacy Policy',
-  description: 'Privacy Policy for DROP. — how we collect, use, and protect your personal data.',
+  description: 'Privacy Policy for Rawous. — how we collect, use, and protect your personal data.',
   alternates: {
     canonical: '/privacy',
   },
@@ -48,7 +49,7 @@ export default function PrivacyPage() {
             </p>
             <ul className="list-disc pl-6 space-y-1 mt-2">
               <li>Name and email address (provided during waitlist signup)</li>
-              <li>City and where you would drink DROP. (optional waitlist fields)</li>
+              <li>City and where you would drink Rawous. (optional waitlist fields)</li>
               <li>Business name, contact name, work email address, and business type (business enquiry fields)</li>
               <li>Phone number and estimated monthly volume (optional business enquiry fields)</li>
             </ul>
@@ -68,7 +69,7 @@ export default function PrivacyPage() {
           <section>
             <h2 className="text-white text-lg font-black uppercase tracking-wider mb-3">3. Data Storage and Security</h2>
             <p>
-              We store submitted waitlist and business enquiry details to manage registrations and respond to requests. Neither form asks you to create an account or provide a password. To request correction or deletion of your submitted information, contact founder@dropwater.in.
+              We store submitted waitlist and business enquiry details to manage registrations and respond to requests. Neither form asks you to create an account or provide a password. To request correction or deletion of your submitted information, contact contactus@rawous.com.
             </p>
           </section>
 
@@ -102,7 +103,7 @@ export default function PrivacyPage() {
               <li>Request a copy of your data in a portable format</li>
             </ul>
             <p className="mt-2">
-              To exercise any of these rights, contact us at <a href="mailto:founder@dropwater.in" className="text-[#C9A84C] hover:underline">founder@dropwater.in</a>.
+              To exercise any of these rights, contact us at <a href="mailto:contactus@rawous.com" className="text-[#C9A84C] hover:underline">contactus@rawous.com</a>.
             </p>
           </section>
 
@@ -110,11 +111,12 @@ export default function PrivacyPage() {
             <h2 className="text-white text-lg font-black uppercase tracking-wider mb-3">7. Contact</h2>
             <p>
               For any questions about this Privacy Policy, please contact us at{' '}
-              <a href="mailto:founder@dropwater.in" className="text-[#C9A84C] hover:underline">founder@dropwater.in</a>.
+              <a href="mailto:contactus@rawous.com" className="text-[#C9A84C] hover:underline">contactus@rawous.com</a>.
             </p>
           </section>
         </div>
       </div>
+      <Footer />
     </main>
   );
 }

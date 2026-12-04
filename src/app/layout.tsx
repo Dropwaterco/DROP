@@ -9,19 +9,19 @@ const playfair = Playfair_Display({ subsets: ['latin'], variable: '--font-serif'
 const spaceMono = Space_Mono({ weight: ['400'], subsets: ['latin'], variable: '--font-mono', display: 'swap', preload: false });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://www.dropwater.in'),
+  metadataBase: new URL('https://rawous.com'),
   alternates: {
     canonical: '/',
   },
   title: {
-    default: 'Premium Canned Water in India | DROP.',
-    template: '%s | DROP.',
+    default: 'Premium Canned Water in India | Rawous.',
+    template: '%s | Rawous.',
   },
-  description: 'Discover DROP., premium still and functional water packaged in recyclable aluminium cans. Launching in India in 2027. Join the early-access list.',
-  keywords: ['Drop Water', 'drop water', 'DROP Water', 'Premium Canned Water', 'Canned Still Water', 'Aluminum Canned Water', 'Mint Water', 'Clove Water', 'Eco Friendly Water'],
-  authors: [{ name: 'DROP. Team' }],
-  creator: 'DROP.',
-  publisher: 'DROP.',
+  description: 'Discover Rawous, premium still and functional water packaged in recyclable aluminium cans. Launching in India in 2027. Join the early-access list.',
+  keywords: ['Rawous', 'Rawous Water', 'Premium Canned Water', 'Canned Still Water', 'Aluminum Canned Water', 'Mint Water', 'Clove Water', 'Eco Friendly Water'],
+  authors: [{ name: 'Rawous Team' }],
+  creator: 'Rawous.',
+  publisher: 'Rawous.',
   formatDetection: {
     email: false,
     address: false,
@@ -29,23 +29,23 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'website',
-    url: 'https://www.dropwater.in',
-    siteName: 'DROP.',
-    title: 'Premium Canned Water in India | DROP.',
+    url: 'https://rawous.com',
+    siteName: 'Rawous.',
+    title: 'Premium Canned Water in India | Rawous.',
     description: 'Premium still and functional water in recyclable aluminium cans.',
     images: [
       {
         url: '/assets/new-can-2.png',
         width: 1200,
         height: 630,
-        alt: 'DROP premium canned water',
+        alt: 'Rawous premium canned water',
       },
     ],
     locale: 'en_IN',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Premium Canned Water in India | DROP.',
+    title: 'Premium Canned Water in India | Rawous.',
     description: 'Premium still and functional water in recyclable aluminium cans.',
     images: ['/assets/new-can-2.png'],
   },
@@ -75,10 +75,10 @@ export default function RootLayout({
             __html: JSON.stringify({
               '@context': 'https://schema.org',
               '@type': 'Organization',
-              name: 'DROP.',
-              url: 'https://www.dropwater.in',
-              logo: 'https://www.dropwater.in/assets/new-can-2.png',
-              email: 'contactus@dropwater.in',
+              name: 'Rawous.',
+              url: 'https://rawous.com',
+              logo: 'https://rawous.com/assets/new-can-2.png',
+              email: 'contactus@rawous.com',
               description: 'An Indian premium water brand creating still and functional water in recyclable aluminium cans.',
               address: {
                 '@type': 'PostalAddress',

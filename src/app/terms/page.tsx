@@ -1,9 +1,10 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
+import Footer from '@/components/Footer';
 
 export const metadata: Metadata = {
   title: 'Terms of Service',
-  description: 'Terms of Service for DROP. — the rules governing your use of our website and services.',
+  description: 'Terms of Service for Rawous. — the rules governing your use of our website and services.',
   alternates: {
     canonical: '/terms',
   },
@@ -44,22 +45,22 @@ export default function TermsPage() {
           <section>
             <h2 className="text-white text-lg font-black uppercase tracking-wider mb-3">1. Acceptance of Terms</h2>
             <p>
-              By accessing and using the DROP. website (dropwater.in), you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our website.
+              By accessing and using the Rawous. website (rawous.com), you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our website.
             </p>
           </section>
 
           <section>
             <h2 className="text-white text-lg font-black uppercase tracking-wider mb-3">2. Description of Service</h2>
             <p>
-              DROP. is a premium canned water brand. Our website provides information about our products, lets individuals join our launch waitlist, and lets businesses submit wholesale enquiries through the forms below the product section. You do not need to create an account to browse our products or submit either form. DROP. has not yet launched commercially; all product references are pre-launch.
+              Rawous. is a premium canned water brand. Our website provides information about our products, lets individuals join our launch waitlist, and lets businesses submit wholesale enquiries through the forms below the product section. You do not need to create an account to browse our products or submit either form. Rawous. has not yet launched commercially; all product references are pre-launch.
             </p>
           </section>
 
           <section>
             <h2 className="text-white text-lg font-black uppercase tracking-wider mb-3">3. Information You Provide Through Our Forms</h2>
             <p>
-              Both forms are voluntary. The individual waitlist form collects your name and email address, with optional fields for your city and where you would drink DROP. We use these details to manage your registration and contact you about the product launch. You can ask to leave the waitlist by emailing{' '}
-              <a href="mailto:founder@dropwater.in" className="text-[#C9A84C] hover:underline">founder@dropwater.in</a>.
+              Both forms are voluntary. The individual waitlist form collects your name and email address, with optional fields for your city and where you would drink Rawous. We use these details to manage your registration and contact you about the product launch. You can ask to leave the waitlist by emailing{' '}
+              <a href="mailto:contactus@rawous.com" className="text-[#C9A84C] hover:underline">contactus@rawous.com</a>.
             </p>
             <p className="mt-3">
               Submitting a business enquiry through the form below the product section is voluntary. The form asks for your business name, contact name, work email address, and business type. You may also provide a phone number and estimated monthly volume. Please provide accurate information and only contact details you are authorised to share.
@@ -73,21 +74,21 @@ export default function TermsPage() {
           <section>
             <h2 className="text-white text-lg font-black uppercase tracking-wider mb-3">4. Enquiries and Product Availability</h2>
             <p>
-              Joining the waitlist or submitting a business enquiry does not constitute a purchase, confirmed order, or binding supply agreement, and does not guarantee product availability. Product details, pricing, availability, and launch timelines may change. Any business order or supply arrangement must be agreed separately with DROP.
+              Joining the waitlist or submitting a business enquiry does not constitute a purchase, confirmed order, or binding supply agreement, and does not guarantee product availability. Product details, pricing, availability, and launch timelines may change. Any business order or supply arrangement must be agreed separately with Rawous.
             </p>
           </section>
 
           <section>
             <h2 className="text-white text-lg font-black uppercase tracking-wider mb-3">5. Intellectual Property</h2>
             <p>
-              All content on this website — including text, graphics, logos, images, and software — is the property of DROP. and is protected by intellectual property laws. You may not reproduce, distribute, or create derivative works without our written consent.
+              All content on this website — including text, graphics, logos, images, and software — is the property of Rawous. and is protected by intellectual property laws. You may not reproduce, distribute, or create derivative works without our written consent.
             </p>
           </section>
 
           <section>
             <h2 className="text-white text-lg font-black uppercase tracking-wider mb-3">6. Limitation of Liability</h2>
             <p>
-              DROP. provides this website on an &quot;as is&quot; basis. We make no warranties, expressed or implied, regarding the accuracy or completeness of the content. To the maximum extent permitted by law, DROP. shall not be liable for any indirect, incidental, or consequential damages arising from your use of this website.
+              Rawous. provides this website on an &quot;as is&quot; basis. We make no warranties, expressed or implied, regarding the accuracy or completeness of the content. To the maximum extent permitted by law, Rawous. shall not be liable for any indirect, incidental, or consequential damages arising from your use of this website.
             </p>
           </section>
 
@@ -109,11 +110,12 @@ export default function TermsPage() {
             <h2 className="text-white text-lg font-black uppercase tracking-wider mb-3">9. Contact</h2>
             <p>
               For questions about these Terms, contact us at{' '}
-              <a href="mailto:founder@dropwater.in" className="text-[#C9A84C] hover:underline">founder@dropwater.in</a>.
+              <a href="mailto:contactus@rawous.com" className="text-[#C9A84C] hover:underline">contactus@rawous.com</a>.
             </p>
           </section>
         </div>
       </div>
+      <Footer />
     </main>
   );
 }

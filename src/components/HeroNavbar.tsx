@@ -78,7 +78,7 @@ export default function HeroNavbar({ activeIndex = 0 }: HeroNavbarProps) {
             </Link>
           )}
           <div className="font-bold text-xl sm:text-2xl tracking-tight transition-colors duration-1000" style={{ color: themeColor }}>
-            <Link href="/" className="outline-none focus:ring-2 focus:ring-white rounded-md font-black block p-1">DROP.</Link>
+            <Link href="/" className="outline-none focus:ring-2 focus:ring-white rounded-md font-black block p-1">Rawous.</Link>
           </div>
         </div>
         

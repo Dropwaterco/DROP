@@ -15,16 +15,16 @@ export class NotificationService {
     const greeting = payload.name ? `Hi ${payload.name},` : 'Hello,';
     const html = `
       <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; border: 1px solid #f0f0f0; border-radius: 8px;">
-        <h2 style="color: #111; margin-top: 0;">DROP.</h2>
+        <h2 style="color: #111; margin-top: 0;">Rawous.</h2>
         <p>${greeting}</p>
-        <p>Thank you for joining the DROP waitlist. We will contact you when the first batch is ready.</p>
+        <p>Thank you for joining the Rawous waitlist. We will contact you when the first batch is ready.</p>
         <p style="margin-top: 30px; font-size: 12px; color: #999;">This is an automated message. Please do not reply directly.</p>
       </div>
     `;
 
     await emailService.send({
       to: payload.email,
-      subject: 'Welcome to the DROP Waitlist',
+      subject: 'Welcome to the Rawous Waitlist',
       html,
     });
   }
@@ -37,22 +37,22 @@ export class NotificationService {
   ): Promise<void> {
     const html = `
       <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; border: 1px solid #f0f0f0; border-radius: 8px;">
-        <h2 style="color: #111; margin-top: 0;">DROP.</h2>
+        <h2 style="color: #111; margin-top: 0;">Rawous.</h2>
         <p>Hi ${payload.contactName},</p>
-        <p>Thank you for reaching out to DROP. We have received your enquiry for <strong>${payload.businessName}</strong> and will contact you shortly.</p>
+        <p>Thank you for reaching out to Rawous. We have received your enquiry for <strong>${payload.businessName}</strong> and will contact you shortly.</p>
         <p style="margin-top: 30px; font-size: 12px; color: #999;">This is an automated message. Please do not reply directly.</p>
       </div>
     `;
 
     await emailService.send({
       to: payload.email,
-      subject: 'Your Business Enquiry to DROP',
+      subject: 'Your Business Enquiry to Rawous',
       html,
     });
   }
 
   /**
-   * Send internal notification to the DROP team
+   * Send internal notification to the Rawous team
    */
   public async sendInternalBusinessEnquiryAlert(
     payload: BusinessEnquiryNotificationPayload

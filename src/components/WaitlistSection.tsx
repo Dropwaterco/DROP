@@ -30,7 +30,7 @@ const consumerConfig: LeadFormConfig = {
     { name: 'name', label: 'Name', type: 'text', required: true, placeholder: 'Your name' },
     { name: 'email', label: 'Email', type: 'email', required: true, placeholder: 'you@email.com' },
     { name: 'city', label: 'City', type: 'text', placeholder: 'Mumbai, Delhi, Bangalore...' },
-    { name: 'drinkContext', label: 'Where would you drink DROP.?', type: 'select', options: DRINK_OPTIONS }
+    { name: 'drinkContext', label: 'Where would you drink Rawous.?', type: 'select', options: DRINK_OPTIONS }
   ]
 };
 
@@ -137,7 +137,7 @@ export default function WaitlistSection() {
               />
               <img
                 src="/assets/black_can_raw.png"
-                alt="DROP canned water"
+                alt="Rawous canned water"
                 className="h-[180px] object-contain drop-shadow-[0_15px_15px_rgba(0,0,0,0.8)] transition-transform duration-500 group-hover:scale-105"
               />
               <div className="absolute bottom-3 left-4 right-4 flex justify-between items-center text-[10px] font-mono text-white/40 border-t border-white/10 pt-2 uppercase">

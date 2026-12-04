@@ -61,7 +61,7 @@ export default function ForBusinessPage() {
         {/* Hero Section */}
         <section className="max-w-5xl mx-auto px-5 sm:px-8 md:px-16 text-center mb-16 md:mb-24">
           <span className="text-[#C9A84C] text-xs sm:text-sm font-black tracking-[0.3em] uppercase block mb-4">
-            DROP. FOR PARTNERS
+            Rawous. FOR PARTNERS
           </span>
           <h1 
             className="text-4xl sm:text-5xl md:text-7xl font-black tracking-tighter uppercase mb-8 leading-none"
@@ -70,7 +70,7 @@ export default function ForBusinessPage() {
             Premium Canned Water for Gyms, Cafés, Hotels and Events
           </h1>
           <p className="text-white/60 text-base sm:text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
-            Plastic bottles don&apos;t belong in premium spaces. Partner with DROP. to offer your guests 
+            Plastic bottles don&apos;t belong in premium spaces. Partner with Rawous. to offer your guests 
             and clients an infinitely recyclable, cold-retaining, and visually striking hydration experience. 
             Infused with trace minerals, mint, or clove.
           </p>

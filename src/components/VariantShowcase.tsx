@@ -23,7 +23,7 @@ export default function VariantShowcase() {
     >
       <div className="relative mx-auto grid w-full max-w-[1800px] grid-rows-[auto_1fr_auto] px-5 py-8 sm:px-10 md:min-h-[100svh] md:px-16 md:py-12">
         <header key={`header-${active.id}`} className="product-copy-enter relative z-20 flex flex-wrap items-center justify-between gap-3 text-[10px] font-medium tracking-[0.12em] md:text-xs md:tracking-[0.2em]">
-          <span>DROP / {active.index}</span>
+          <span>Rawous / {active.index}</span>
           <span className={isDark ? 'text-white/48' : 'text-black/48'}>{active.name} / {active.capacity}</span>
         </header>
 
@@ -58,7 +58,7 @@ export default function VariantShowcase() {
             <span>{active.capacity} / recyclable aluminium</span>
           </div>
           <div className={`h-px w-full ${isDark ? 'bg-white/18' : 'bg-black/20'}`} aria-hidden="true" />
-          <nav className="mt-4 grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:items-center sm:justify-center sm:gap-x-3" aria-label="Choose a DROP product">
+          <nav className="mt-4 grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:items-center sm:justify-center sm:gap-x-3" aria-label="Choose a Rawous product">
             {PRODUCT_3D_CONFIG.map((product, index) => (
               <button
                 key={product.id}

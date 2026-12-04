@@ -25,7 +25,6 @@ export default function Footer({ theme = "default" }: FooterProps) {
   const borderLine = isOlive ? "border-[#C9A84C]/20" : "border-white/10";
   const socialText = isOlive ? "text-[#C9A84C]/60 hover:text-[#C9A84C]" : "text-gray-400 hover:text-white";
   const copyText = isOlive ? "text-[#C9A84C]/50" : "text-gray-500";
-  const strokeMobile = isOlive ? "2px #C9A84C" : "2px white";
 
   const navLinks = [
     { label: "Products", href: "/#products" },
@@ -35,7 +34,7 @@ export default function Footer({ theme = "default" }: FooterProps) {
   ];
 
   return (
-    <footer className={`relative h-fit overflow-hidden border-t font-sans ${footerBg}`}>
+    <footer data-footer-theme={theme} className={`relative h-fit overflow-hidden border-t font-sans ${footerBg}`}>
       <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-14 pt-16 sm:pt-20 pb-0 z-40 relative">
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8 lg:gap-16 pb-12 relative z-10 mt-8">
@@ -46,7 +45,7 @@ export default function Footer({ theme = "default" }: FooterProps) {
                 className={`text-5xl font-black tracking-tighter ${titleText}`}
                 style={{ fontFamily: '"Anton", "Bebas Neue", "Druk Condensed", Impact, sans-serif' }}
               >
-                DROP.
+                Rawous.
               </h2>
             </Link>
             <p className={`text-sm leading-relaxed font-medium max-w-xs ${descText}`}>
@@ -84,8 +83,8 @@ export default function Footer({ theme = "default" }: FooterProps) {
               </li>
               <li className="flex items-center space-x-3 min-w-0">
                 <Mail size={16} stroke={iconColor} className="shrink-0" />
-                <a href="mailto:contactus@dropwater.in" className={`transition-colors break-all ${linkHover} focus:outline-none focus:ring-2 focus:ring-[#8b5cf6] rounded-sm p-1 inline-block`}>
-                  contactus@dropwater.in
+                <a href="mailto:contactus@rawous.com" className={`transition-colors break-all ${linkHover} focus:outline-none focus:ring-2 focus:ring-[#8b5cf6] rounded-sm p-1 inline-block`}>
+                  contactus@rawous.com
                 </a>
               </li>
               <li className="flex items-center space-x-3">
@@ -147,32 +146,17 @@ export default function Footer({ theme = "default" }: FooterProps) {
           {/* Copyright + India */}
           <div className="text-center md:text-right">
             <p className={`font-medium ${copyText}`}>
-              &copy; {new Date().getFullYear()} Drop Water. All rights reserved.
+              &copy; {new Date().getFullYear()} Rawous Water. All rights reserved.
             </p>
             <p className={`text-[10px] mt-1 font-medium tracking-wider uppercase ${copyText}`}>
-              Drop Water — India — Coming Soon
+              Rawous Water — India — Coming Soon
             </p>
           </div>
         </div>
       </div>
 
-      {/* Text hover effect */}
-      <div className="lg:flex hidden h-[30rem] -mt-20 -mb-24 relative z-10 pointer-events-auto">
-        <TextHoverEffect text="DROP." className="z-50" theme={theme} />
-      </div>
-
-      {/* Fallback giant text for mobile */}
-      <div className="flex lg:hidden absolute bottom-[-5vh] left-1/2 -translate-x-1/2 w-full text-center pointer-events-none opacity-[0.03] overflow-hidden select-none z-0">
-        <div 
-          className="text-[clamp(8rem,25vw,20rem)] font-black tracking-tighter"
-          style={{
-            fontFamily: '"Anton", "Bebas Neue", "Druk Condensed", Impact, sans-serif',
-            WebkitTextStroke: strokeMobile,
-            color: 'transparent'
-          }}
-        >
-          DROP.
-        </div>
+      <div className="relative z-10 flex aspect-[19/5] lg:aspect-auto lg:h-[30rem] lg:-mt-20 lg:-mb-24">
+        <TextHoverEffect text="Rawous." className="z-50" />
       </div>
 
       <FooterBackgroundGradient theme={theme} />

@@ -38,8 +38,8 @@ const MILESTONES: Milestone[] = [
   },
   {
     year: '2025',
-    title: 'THE FIRST DROP',
-    desc: 'Market launch across global design capitals. DROP. becomes the standard for luxury hydration in high-end galleries and concept stores.',
+    title: 'THE FIRST Rawous',
+    desc: 'Market launch across global design capitals. Rawous. becomes the standard for luxury hydration in high-end galleries and concept stores.',
     tag: 'Pre-Launch'
   },
   {
@@ -51,7 +51,7 @@ const MILESTONES: Milestone[] = [
   {
     year: '2027',
     title: 'THE FUTURE',
-    desc: 'Beyond hydration. Atmospheric water generation integrated into luxury architecture. The DROP. ecosystem expands into total environmental purity.',
+    desc: 'Beyond hydration. Atmospheric water generation integrated into luxury architecture. The Rawous. ecosystem expands into total environmental purity.',
     tag: 'Vision'
   }
 ];
@@ -563,7 +563,7 @@ export default function StoryClient() {
                     The Future
                   </h3>
                   <p className="text-white/60 text-sm leading-relaxed font-medium">
-                    Be a part of our next milestone. Join the DROP roadmap waitlist today.
+                    Be a part of our next milestone. Join the Rawous roadmap waitlist today.
                   </p>
                   <Link 
                     href="/#waitlist"
@@ -671,10 +671,10 @@ export default function StoryClient() {
               <div className="col-span-2 md:col-span-2 lg:col-span-3 row-span-2 bento-card bg-white rounded-[2rem] p-8 flex flex-col justify-between shadow-sm border border-black/5 hover:border-[#007aff]/30">
                 <div>
                   <span className="text-[#007aff] font-black text-4xl opacity-20 block">2025</span>
-                  <h4 className="text-lg font-bold text-[#1d1d1f] mt-1">THE FIRST DROP</h4>
+                  <h4 className="text-lg font-bold text-[#1d1d1f] mt-1">THE FIRST Rawous</h4>
                 </div>
                 <p className="text-[#86868b] text-sm leading-relaxed font-medium">
-                  Market launch across global design capitals. DROP. becomes the gallery standard.
+                  Market launch across global design capitals. Rawous. becomes the gallery standard.
                 </p>
               </div>
 
@@ -685,7 +685,7 @@ export default function StoryClient() {
                   <h4 className="text-lg font-bold text-[#1d1d1f] mt-1">THE VALIDATION</h4>
                 </div>
                 <p className="text-[#86868b] text-sm leading-relaxed font-medium">
-                  Hospitality, fitness and retail pilots refined DROP. ahead of the India launch.
+                  Hospitality, fitness and retail pilots refined Rawous. ahead of the India launch.
                 </p>
               </div>
 
@@ -695,7 +695,7 @@ export default function StoryClient() {
                   <span className="text-white/40 font-black text-4xl block">2027</span>
                   <h4 className="text-2xl font-bold text-white mt-1 italic tracking-tight">THE FUTURE</h4>
                   <p className="text-white/80 text-sm leading-relaxed font-medium mt-2 max-w-lg">
-                    Atmospheric water generation integrated into luxury architecture. The DROP ecosystem expands.
+                    Atmospheric water generation integrated into luxury architecture. The Rawous ecosystem expands.
                   </p>
                 </div>
                 <button className="bg-white text-[#007aff] font-bold text-[10px] tracking-widest uppercase px-6 py-3 rounded-full hover:scale-105 active:scale-95 transition-transform w-max">
@@ -705,11 +705,11 @@ export default function StoryClient() {
 
               {/* Social/Link card */}
               <div className="col-span-2 md:col-span-2 lg:col-span-4 row-span-2 bento-card bg-white rounded-[2rem] p-8 flex flex-col justify-between shadow-sm border border-black/5 hover:border-[#007aff]/30">
-                <div className="text-xl font-black text-[#1d1d1f]">DROP.</div>
+                <div className="text-xl font-black text-[#1d1d1f]">Rawous.</div>
                 <div>
                   <p className="text-[10px] font-bold uppercase tracking-widest text-[#86868b] mb-3">Connect</p>
                   <div className="flex gap-3 text-[#007aff]">
-                    <a href="mailto:contactus@dropwater.in" className="w-8 h-8 rounded-full bg-[#f5f5f7] flex items-center justify-center font-bold">@</a>
+                    <a href="mailto:contactus@rawous.com" className="w-8 h-8 rounded-full bg-[#f5f5f7] flex items-center justify-center font-bold">@</a>
                     <a href="https://www.instagram.com/dropwaterco" target="_blank" rel="noopener noreferrer" className="w-8 h-8 rounded-full bg-[#f5f5f7] flex items-center justify-center font-bold">IG</a>
                   </div>
                 </div>
@@ -726,7 +726,7 @@ export default function StoryClient() {
           <main className="mx-auto max-w-[1600px] px-5 pb-32 sm:px-8 md:px-14">
             <header className="grid gap-8 border-y-2 border-black py-8 md:grid-cols-[1fr_auto] md:items-end md:py-12">
               <div>
-                <span className="mb-5 block text-[10px] font-black uppercase tracking-[0.35em]">DROP. archive / Volume 01</span>
+                <span className="mb-5 block text-[10px] font-black uppercase tracking-[0.35em]">Rawous. archive / Volume 01</span>
                 <h1 className="text-[clamp(3.5rem,15vw,13rem)] font-black uppercase leading-[0.9] tracking-[-0.04em] md:leading-[0.85]">
                   The
                   <br />
@@ -771,7 +771,7 @@ export default function StoryClient() {
                 href="/#waitlist"
                 className="inline-flex w-max bg-black px-9 py-5 text-xs font-black uppercase tracking-[0.22em] text-[#D9FF43] transition-transform hover:-translate-y-1 active:translate-y-0"
               >
-                Join the first DROP.
+                Join the first Rawous.
               </Link>
             </div>
           </main>
@@ -779,8 +779,8 @@ export default function StoryClient() {
       )}
 
       {/* Global Story Page Footer */}
-      <div className={preset === 'bento' ? 'bg-[#f5f5f7]' : 'bg-black'}>
-        <Footer theme={preset === 'bento' || preset === 'editorial' ? 'olive' : 'default'} />
+      <div id="story-footer" className={preset === 'bento' ? 'bg-[#f5f5f7]' : 'bg-black'}>
+        <Footer theme="olive" />
       </div>
 
     </div>
@@ -790,6 +790,16 @@ export default function StoryClient() {
 function stylePresets() {
   return (
     <style dangerouslySetInnerHTML={{__html: `
+      #story-footer .footer-outline-glow path,
+      #story-footer .footer-hover-glow path,
+      #story-footer .footer-running-light path {
+        stroke: #c9a84c;
+      }
+
+      #story-footer a:focus {
+        --tw-ring-color: #c9a84c;
+      }
+
       /* Common WebGL background animations */
       @keyframes pulse-light-glow {
         0%, 100% { opacity: 0.5; transform: scale(1); }

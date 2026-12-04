@@ -6,8 +6,8 @@ import { NextResponse, type NextRequest } from 'next/server';
  */
 
 const ALLOWED_ORIGINS = new Set([
-  'https://www.dropwater.in',
-  'https://dropwater.in',
+  'https://rawous.com',
+  'https://www.rawous.com',
   // Add localhost for development
   ...(process.env.NODE_ENV === 'development'
     ? ['http://localhost:3002', 'http://127.0.0.1:3002']

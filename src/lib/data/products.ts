@@ -20,7 +20,7 @@ export const PRODUCTS: Product[] = [
   {
     id: 'still-water',
     slug: 'still-water',
-    displayName: 'DROP Still Water',
+    displayName: 'Rawous Still Water',
     variantName: 'Pure Silver',
     waterType: 'Still Water',
     flavour: 'None',
@@ -34,7 +34,7 @@ export const PRODUCTS: Product[] = [
   {
     id: 'mint',
     slug: 'mint-water',
-    displayName: 'DROP Mint Water',
+    displayName: 'Rawous Mint Water',
     variantName: 'Deep Purple',
     waterType: 'Still Water',
     flavour: 'Mint',
@@ -48,7 +48,7 @@ export const PRODUCTS: Product[] = [
   {
     id: 'athlete',
     slug: 'athlete-water',
-    displayName: 'DROP Athlete Edition',
+    displayName: 'Rawous Athlete Edition',
     variantName: 'Full Black',
     waterType: 'Still Water',
     flavour: 'Trace Minerals',
@@ -62,7 +62,7 @@ export const PRODUCTS: Product[] = [
   {
     id: 'clove',
     slug: 'clove-water',
-    displayName: 'DROP Clove Water',
+    displayName: 'Rawous Clove Water',
     variantName: 'Blood Red',
     waterType: 'Still Water',
     flavour: 'Clove',

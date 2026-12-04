@@ -31,7 +31,7 @@ interface ProductDetails {
 
 const PRODUCT_DATA: Record<string, ProductDetails> = {
   'still-water': {
-    title: 'Premium Still Water in Recyclable Aluminium Cans | DROP.',
+    title: 'Premium Still Water in Recyclable Aluminium Cans | Rawous.',
     metaDescription: 'Crisp, premium still water packaged in infinitely recyclable aluminium cans. Safe, clean, and plastic-free everyday hydration.',
     h1: 'Premium Still Water in Recyclable Aluminium Cans',
     explanation: 'Pure, crisp water sourced from premium aquifers, filtered to perfection and canned in aluminum to protect against light and air, keeping it colder longer. The future of sustainable everyday hydration.',
@@ -42,7 +42,7 @@ const PRODUCT_DATA: Record<string, ProductDetails> = {
     intendedUse: 'Everyday hydration, office spaces, dining, hotels, and general health.',
     launch: 'Launching in India in 2027. Join the early-access waitlist.',
     img: '/assets/new-can-2.png',
-    altText: 'DROP premium still water in a silver aluminium can',
+    altText: 'Rawous premium still water in a silver aluminium can',
     accentColor: '#C9A84C',
     faqs: [
       {
@@ -50,7 +50,7 @@ const PRODUCT_DATA: Record<string, ProductDetails> = {
         answer: 'Aluminium cans are infinitely recyclable, meaning 100% of the can can be recycled back into a new can. Over 75% of all aluminium ever produced is still in use today. Additionally, aluminium cans keep water colder for much longer and are completely free from microplastics.'
       },
       {
-        question: 'Where is DROP. Still Water sourced?',
+        question: 'Where is Rawous Still Water sourced?',
         answer: 'Sourced from pristine local aquifers under strict quality controls, preserving natural crispness.'
       },
       {
@@ -60,8 +60,8 @@ const PRODUCT_DATA: Record<string, ProductDetails> = {
     ]
   },
   'mint-water': {
-    title: 'Cooling Mint Infused Canned Water | DROP.',
-    metaDescription: 'Refresh and recover with DROP Mint functional water. Cooling natural mint infusion in premium aluminium cans with zero sugar.',
+    title: 'Cooling Mint Infused Canned Water | Rawous.',
+    metaDescription: 'Refresh and recover with Rawous Mint functional water. Cooling natural mint infusion in premium aluminium cans with zero sugar.',
     h1: 'Cooling Mint Functional Water in Recyclable Cans',
     explanation: 'A crisp, cooling natural mint-infused functional water. Perfect to reset your day, revitalize your senses, and recover from intense activities. Zero calories, zero sweeteners, 100% natural.',
     ingredients: 'Purified Water, Natural Mint Extracts, Electrolytes.',
@@ -71,12 +71,12 @@ const PRODUCT_DATA: Record<string, ProductDetails> = {
     intendedUse: 'Mid-day refresh, workout recovery, mental reset, and clean hydration.',
     launch: 'Launching in India in 2027. Pre-order now open.',
     img: '/assets/new-can-variant-1.png',
-    altText: 'DROP mint functional water can in premium purple aluminium packaging',
+    altText: 'Rawous mint functional water can in premium purple aluminium packaging',
     accentColor: '#8b5cf6',
     faqs: [
       {
         question: 'Does it contain artificial flavors?',
-        answer: 'No. DROP Mint Water is infused with 100% natural mint extracts with zero artificial additives, sweeteners, or preservatives.'
+        answer: 'No. Rawous Mint Water is infused with 100% natural mint extracts with zero artificial additives, sweeteners, or preservatives.'
       },
       {
         question: 'Is it carbonated?',
@@ -85,8 +85,8 @@ const PRODUCT_DATA: Record<string, ProductDetails> = {
     ]
   },
   'clove-water': {
-    title: 'Aromatic Clove Infused Vitality Water | DROP.',
-    metaDescription: 'Restore natural vitality with DROP Clove functional water. Savor traditional health benefits of clove extract in premium canned water.',
+    title: 'Aromatic Clove Infused Vitality Water | Rawous.',
+    metaDescription: 'Restore natural vitality with Rawous Clove functional water. Savor traditional health benefits of clove extract in premium canned water.',
     h1: 'Aromatic Clove Functional Water in Recyclable Cans',
     explanation: 'A unique functional water infused with aromatic organic clove extracts. Sourced from traditional Indian spices, clove extract helps restore vitality, aids digestion, and provides natural antioxidant properties.',
     ingredients: 'Purified Water, Organic Clove Extracts, Active Minerals.',
@@ -96,7 +96,7 @@ const PRODUCT_DATA: Record<string, ProductDetails> = {
     intendedUse: 'Post-meal digestion, daily wellness booster, vitality enhancement, and premium hydration.',
     launch: 'Launching in India in 2027. Join the early-access list.',
     img: '/assets/clove_can_transparent_fixed.png',
-    altText: 'DROP clove water in a premium blood red aluminium can',
+    altText: 'Rawous clove water in a premium blood red aluminium can',
     accentColor: '#EF4444',
     faqs: [
       {
@@ -110,10 +110,10 @@ const PRODUCT_DATA: Record<string, ProductDetails> = {
     ]
   },
   'athlete-water': {
-    title: 'High-Performance Athlete Hydration Canned Water | DROP.',
-    metaDescription: 'Elevated hydration for high-performance training. DROP Athlete Edition is mineral-rich canned water with zero sugar.',
+    title: 'High-Performance Athlete Hydration Canned Water | Rawous.',
+    metaDescription: 'Elevated hydration for high-performance training. Rawous Athlete Edition is mineral-rich canned water with zero sugar.',
     h1: 'High-Performance Athlete Hydration in Recyclable Cans',
-    explanation: 'Engineered for high-intensity training. DROP Athlete Edition packs an elevated blend of essential electrolytes and trace minerals to fuel recovery, prevent dehydration, and optimize performance. Fully sugar-free.',
+    explanation: 'Engineered for high-intensity training. Rawous Athlete Edition packs an elevated blend of essential electrolytes and trace minerals to fuel recovery, prevent dehydration, and optimize performance. Fully sugar-free.',
     ingredients: 'Purified Water, Sodium Chloride, Potassium Bicarbonate, Magnesium Carbonate, Trace Minerals.',
     canSize: '330ml & 500ml',
     sugar: '0g Sugar (Zero Carbs)',
@@ -121,12 +121,12 @@ const PRODUCT_DATA: Record<string, ProductDetails> = {
     intendedUse: 'Fitness training, running, athletics, yoga, and high-performance recovery.',
     launch: 'Launching in India in 2027. Pre-order active.',
     img: '/assets/black_can_raw.png',
-    altText: 'DROP athlete edition functional water in a matte black aluminium can',
+    altText: 'Rawous athlete edition functional water in a matte black aluminium can',
     accentColor: '#1F2937',
     faqs: [
       {
         question: 'How does this compare to standard sports drinks?',
-        answer: 'Most sports drinks are loaded with sugars and artificial coloring. DROP Athlete Edition provides the same essential electrolytes but with 0g sugar, 0 calories, and zero artificial dyes, served cold in a premium aluminium can.'
+        answer: 'Most sports drinks are loaded with sugars and artificial coloring. Rawous Athlete Edition provides the same essential electrolytes but with 0g sugar, 0 calories, and zero artificial dyes, served cold in a premium aluminium can.'
       },
       {
         question: 'Can I drink it daily?',

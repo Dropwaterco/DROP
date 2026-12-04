@@ -35,7 +35,7 @@ export default function WhyDropSection() {
       <div className="absolute inset-x-0 top-0 h-px bg-black/10" />
       <div className="mx-auto grid max-w-[1500px] lg:grid-cols-[0.9fr_1.1fr]">
         <div className="relative flex flex-col justify-between overflow-hidden bg-[#C9A84C] px-6 py-10 sm:px-10 md:px-16 md:py-24 lg:min-h-[860px]">
-          <span className="text-[10px] font-black tracking-[0.34em] uppercase">The DROP. standard / 03</span>
+          <span className="text-[10px] font-black tracking-[0.34em] uppercase">The Rawous. standard / 03</span>
 
           <div className="relative z-10 my-12 md:my-20">
             <p className="mb-5 max-w-sm text-sm font-bold uppercase tracking-[0.18em] text-black/55">
@@ -44,7 +44,7 @@ export default function WhyDropSection() {
             <h2 className="font-[var(--font-heading)] text-[clamp(4.5rem,15vw,10rem)] font-black uppercase leading-[0.76] tracking-[-0.055em]">
               Why
               <br />
-              DROP.
+              Rawous.
             </h2>
           </div>
 

@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: '/api/',
     },
-    sitemap: 'https://www.dropwater.in/sitemap.xml',
+    sitemap: 'https://rawous.com/sitemap.xml',
   };
 }

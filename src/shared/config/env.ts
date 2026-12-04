@@ -10,10 +10,10 @@ const envSchema = z.object({
   SMTP_PORT: z.coerce.number().optional(),
   SMTP_USER: z.string().optional(),
   SMTP_PASS: z.string().optional(),
-  SMTP_FROM: z.string().email().default('no-reply@dropwater.in'),
+  SMTP_FROM: z.string().email().default('no-reply@rawous.com'),
   
   // Notification recipient
-  TEAM_EMAIL: z.string().email().default('partnerships@dropwater.in'),
+  TEAM_EMAIL: z.string().email().default('contactus@rawous.com'),
 });
 
 let env: z.infer<typeof envSchema>;
@@ -40,8 +40,8 @@ try {
   env = envSchema.parse({
     NODE_ENV: 'production',
     DATABASE_URL: 'postgresql://postgres:postgres@localhost:5432/drop',
-    SMTP_FROM: 'no-reply@dropwater.in',
-    TEAM_EMAIL: 'partnerships@dropwater.in',
+    SMTP_FROM: 'no-reply@rawous.com',
+    TEAM_EMAIL: 'contactus@rawous.com',
   });
 }
 

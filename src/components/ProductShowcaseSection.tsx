@@ -79,7 +79,7 @@ export default function ProductShowcaseSection() {
             lineHeight: 0.95,
           }}
         >
-          DROP. Still Water — 330ML & 500ML
+          Rawous Still Water — 330ML & 500ML
         </h2>
         <p className="text-white/60 text-base md:text-lg leading-relaxed font-medium max-w-2xl mx-auto mb-20">
           Still water. Recyclable aluminium can. No plastic, no sugar, no flavour unless you want it —<br className="hidden md:block" />
@@ -94,7 +94,7 @@ export default function ProductShowcaseSection() {
               <div className="relative w-full max-w-[13rem] min-[420px]:max-w-none mx-auto aspect-[3/5] mb-4">
                 <Image
                   src={can.image}
-                  alt={`DROP. ${can.name}`}
+                  alt={`Rawous. ${can.name}`}
                   fill
                   sizes="(max-width: 420px) 60vw, (max-width: 768px) 40vw, (max-width: 1200px) 20vw, 250px"
                   className="object-contain transition-transform duration-700 group-hover:scale-105"

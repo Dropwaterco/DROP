@@ -10,7 +10,7 @@ export function ProductFallback({ product }: { product: Product3DConfig }) {
     <div className="relative mx-auto h-full w-full max-w-[460px]" aria-label={`${product.name} product view`}>
       <Image
         src={product.fallbackImage}
-        alt={`DROP ${product.name.toLowerCase()} aluminium water can`}
+        alt={`Rawous ${product.name.toLowerCase()} aluminium water can`}
         fill
         priority={product.index === '01'}
         quality={90}

@@ -1,23 +1,23 @@
 import StoryClient from './StoryClient';
 
 export const metadata = {
-  title: { absolute: 'Our Story | DROP.' },
-  description: 'Explore DROP. still water, mint water, clove water and athlete hydration in premium recyclable aluminium cans.',
+  title: { absolute: 'Our Story | Rawous.' },
+  description: 'Explore Rawous. still water, mint water, clove water and athlete hydration in premium recyclable aluminium cans.',
   alternates: {
     canonical: '/story',
   },
   openGraph: {
-    title: 'Our Story | DROP.',
-    description: 'Explore DROP. still water, mint water, clove water and athlete hydration in premium recyclable aluminium cans.',
-    siteName: 'DROP.',
+    title: 'Our Story | Rawous.',
+    description: 'Explore Rawous. still water, mint water, clove water and athlete hydration in premium recyclable aluminium cans.',
+    siteName: 'Rawous.',
     locale: 'en_IN',
-    url: 'https://www.dropwater.in/story',
+    url: 'https://rawous.com/story',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Our Story | DROP.',
-    description: 'Explore DROP. still water, mint water, clove water and athlete hydration in premium recyclable aluminium cans.',
+    title: 'Our Story | Rawous.',
+    description: 'Explore Rawous. still water, mint water, clove water and athlete hydration in premium recyclable aluminium cans.',
   },
 };
 

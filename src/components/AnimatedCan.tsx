@@ -8,22 +8,22 @@ import gsap from 'gsap';
 // Cropped exports share a consistent frame without stretching the packaging.
 const CANS = [
   { 
-    id: 'purple', src: '/assets/cans/mint.webp', alt: 'DROP mint functional water can in premium purple aluminium packaging',
+    id: 'purple', src: '/assets/cans/mint.webp', alt: 'Rawous mint functional water can in premium purple aluminium packaging',
     filter: 'drop-shadow(0 20px 30px rgba(0,0,0,0.8))',
     mobileFilter: 'drop-shadow(0 10px 15px rgba(0,0,0,0.5))'
   },
   { 
-    id: 'red', src: '/assets/cans/clove.webp', alt: 'DROP clove water in a premium blood red aluminium can',
+    id: 'red', src: '/assets/cans/clove.webp', alt: 'Rawous clove water in a premium blood red aluminium can',
     filter: 'drop-shadow(0px 0px 1.5px rgba(0,0,0,0.5)) drop-shadow(0px 10px 30px rgba(0,0,0,0.15))',
     mobileFilter: 'drop-shadow(0px 5px 15px rgba(0,0,0,0.3))'
   },
   { 
-    id: 'black', src: '/assets/cans/athlete.webp', alt: 'DROP athlete edition functional water in a matte black aluminium can',
+    id: 'black', src: '/assets/cans/athlete.webp', alt: 'Rawous athlete edition functional water in a matte black aluminium can',
     filter: 'drop-shadow(0px 0px 1.5px rgba(0,0,0,0.5)) drop-shadow(0px 10px 30px rgba(0,0,0,0.15))',
     mobileFilter: 'drop-shadow(0px 5px 15px rgba(0,0,0,0.3))'
   },
   {
-    id: 'silver', src: '/assets/cans/original.webp', alt: 'DROP premium still water in a sleek silver aluminium can',
+    id: 'silver', src: '/assets/cans/original.webp', alt: 'Rawous premium still water in a sleek silver aluminium can',
     filter: 'drop-shadow(0px 0px 1.5px rgba(0,0,0,0.5)) drop-shadow(0px 10px 30px rgba(0,0,0,0.15))',
     mobileFilter: 'drop-shadow(0px 5px 15px rgba(0,0,0,0.3))'
   }
