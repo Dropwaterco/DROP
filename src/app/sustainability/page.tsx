@@ -11,7 +11,7 @@ export const metadata = {
     description: 'Learn why Rawous. uses recyclable aluminium cans to create a more sustainable alternative to single-use plastic water bottles.',
     siteName: 'Rawous.',
     locale: 'en_IN',
-    url: 'https://rawous.com/sustainability',
+    url: 'https://www.rawous.com/sustainability',
     type: 'website',
   },
   twitter: {

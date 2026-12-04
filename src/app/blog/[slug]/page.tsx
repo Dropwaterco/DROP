@@ -185,7 +185,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       type: 'article',
       siteName: 'Rawous.',
       locale: 'en_IN',
-      url: `https://rawous.com/blog/${slug}`,
+      url: `https://www.rawous.com/blog/${slug}`,
       publishedTime: article.datePublished,
       authors: ['Rawous Editorial Team'],
       images: [article.image],
@@ -207,8 +207,8 @@ export default async function ArticlePage({ params }: Props) {
     notFound();
   }
 
-  const articleUrl = `https://rawous.com/blog/${slug}`;
-  const articleImage = new URL(article.image, 'https://rawous.com').toString();
+  const articleUrl = `https://www.rawous.com/blog/${slug}`;
+  const articleImage = new URL(article.image, 'https://www.rawous.com').toString();
   const blogPostingJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'BlogPosting',
@@ -226,10 +226,10 @@ export default async function ArticlePage({ params }: Props) {
     publisher: {
       '@type': 'Organization',
       name: 'Rawous.',
-      url: 'https://rawous.com',
+      url: 'https://www.rawous.com',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://rawous.com/assets/new-can-2.png',
+        url: 'https://www.rawous.com/assets/new-can-2.png',
       },
     },
   };

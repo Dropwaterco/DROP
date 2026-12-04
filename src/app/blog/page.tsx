@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     description: 'Explore insights on sustainable packaging, aluminium recycling in India, functional water benefits, and premium hydration guides.',
     siteName: 'Rawous.',
     locale: 'en_IN',
-    url: 'https://rawous.com/blog',
+    url: 'https://www.rawous.com/blog',
     type: 'website',
     images: ['/assets/new-can-2.png'],
   },

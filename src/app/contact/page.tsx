@@ -8,14 +8,14 @@ export const metadata: Metadata = {
   title: 'For Business',
   description: 'Offer your guests a premium hydration experience. Partner with Rawous for luxury canned water in your café, gym, or hotel.',
   alternates: {
-    canonical: 'https://rawous.com/contact',
+    canonical: 'https://www.rawous.com/contact',
   },
   openGraph: {
     title: 'Partner With Rawous. | For Business',
     description: 'Partner with Rawous. to bring premium recyclable canned water to your café, gym, hotel, or hospitality venue.',
     siteName: 'Rawous.',
     locale: 'en_IN',
-    url: 'https://rawous.com/contact',
+    url: 'https://www.rawous.com/contact',
     type: 'website',
     images: ['/assets/new-can-2.png'],
   },

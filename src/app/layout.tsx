@@ -9,7 +9,7 @@ const playfair = Playfair_Display({ subsets: ['latin'], variable: '--font-serif'
 const spaceMono = Space_Mono({ weight: ['400'], subsets: ['latin'], variable: '--font-mono', display: 'swap', preload: false });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://rawous.com'),
+  metadataBase: new URL('https://www.rawous.com'),
   alternates: {
     canonical: '/',
   },
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'website',
-    url: 'https://rawous.com',
+    url: 'https://www.rawous.com',
     siteName: 'Rawous.',
     title: 'Premium Canned Water in India | Rawous.',
     description: 'Premium still and functional water in recyclable aluminium cans.',
@@ -76,8 +76,8 @@ export default function RootLayout({
               '@context': 'https://schema.org',
               '@type': 'Organization',
               name: 'Rawous.',
-              url: 'https://rawous.com',
-              logo: 'https://rawous.com/assets/new-can-2.png',
+              url: 'https://www.rawous.com',
+              logo: 'https://www.rawous.com/assets/new-can-2.png',
               email: 'contactus@rawous.com',
               description: 'An Indian premium water brand creating still and functional water in recyclable aluminium cans.',
               address: {

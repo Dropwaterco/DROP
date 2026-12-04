@@ -1,7 +1,7 @@
 import { MetadataRoute } from 'next';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://rawous.com';
+  const baseUrl = 'https://www.rawous.com';
   
   const staticRoutes = [
     { url: `${baseUrl}`, changeFrequency: 'weekly' as const, priority: 1.0 },

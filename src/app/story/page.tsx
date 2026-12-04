@@ -11,7 +11,7 @@ export const metadata = {
     description: 'Explore Rawous. still water, mint water, clove water and athlete hydration in premium recyclable aluminium cans.',
     siteName: 'Rawous.',
     locale: 'en_IN',
-    url: 'https://rawous.com/story',
+    url: 'https://www.rawous.com/story',
     type: 'website',
   },
   twitter: {

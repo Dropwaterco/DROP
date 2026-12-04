@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: '/api/',
     },
-    sitemap: 'https://rawous.com/sitemap.xml',
+    sitemap: 'https://www.rawous.com/sitemap.xml',
   };
 }
