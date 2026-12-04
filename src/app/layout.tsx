@@ -10,15 +10,12 @@ const spaceMono = Space_Mono({ weight: ['400'], subsets: ['latin'], variable: '-
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.rawous.com'),
-  alternates: {
-    canonical: '/',
-  },
   title: {
     default: 'Premium Canned Water in India | Rawous.',
     template: '%s | Rawous.',
   },
   description: 'Discover Rawous, premium still and functional water packaged in recyclable aluminium cans. Launching in India in 2027. Join the early-access list.',
-  keywords: ['Rawous', 'Rawous Water', 'Premium Canned Water', 'Canned Still Water', 'Aluminum Canned Water', 'Mint Water', 'Clove Water', 'Eco Friendly Water'],
+  keywords: ['Rawous', 'Rawous Water', 'Premium Canned Water', 'Canned Still Water', 'Aluminium Canned Water India', 'Functional Water India', 'Recyclable Water Cans', 'Athlete Hydration', 'Mint Water', 'Clove Water', 'Eco Friendly Water'],
   authors: [{ name: 'Rawous Team' }],
   creator: 'Rawous.',
   publisher: 'Rawous.',
@@ -52,6 +49,13 @@ export const metadata: Metadata = {
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+      'max-video-preview': -1,
+    },
   },
 };
 
@@ -75,6 +79,7 @@ export default function RootLayout({
             __html: JSON.stringify({
               '@context': 'https://schema.org',
               '@type': 'Organization',
+              '@id': 'https://www.rawous.com/#organization',
               name: 'Rawous.',
               url: 'https://www.rawous.com',
               logo: 'https://www.rawous.com/assets/new-can-2.png',

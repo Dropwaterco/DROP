@@ -1,13 +1,13 @@
 import SustainabilityClient from './SustainabilityClient';
 
 export const metadata = {
-  title: { absolute: 'Sustainability | Rawous. No Plastic. No Bullsh*t.' },
+  title: { absolute: 'Recyclable Aluminium Water Cans | Rawous.' },
   description: 'Learn why Rawous. uses recyclable aluminium cans to create a more sustainable alternative to single-use plastic water bottles.',
   alternates: {
     canonical: '/sustainability',
   },
   openGraph: {
-    title: 'Sustainability | Rawous. No Plastic. No Bullsh*t.',
+    title: 'Recyclable Aluminium Water Cans | Rawous.',
     description: 'Learn why Rawous. uses recyclable aluminium cans to create a more sustainable alternative to single-use plastic water bottles.',
     siteName: 'Rawous.',
     locale: 'en_IN',
@@ -16,7 +16,7 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Sustainability | Rawous. No Plastic. No Bullsh*t.',
+    title: 'Recyclable Aluminium Water Cans | Rawous.',
     description: 'Learn why Rawous. uses recyclable aluminium cans to create a more sustainable alternative to single-use plastic water bottles.',
   },
 };

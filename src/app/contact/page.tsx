@@ -5,13 +5,13 @@ import ContactSection from '@/components/ContactSection';
 import Footer from '@/components/Footer';
 
 export const metadata: Metadata = {
-  title: 'For Business',
-  description: 'Offer your guests a premium hydration experience. Partner with Rawous for luxury canned water in your café, gym, or hotel.',
+  title: 'Contact Rawous & Partnership Enquiries',
+  description: 'Contact Rawous for canned water partnerships in India. Enquire about still and functional water for cafés, gyms, hotels, offices and events.',
   alternates: {
     canonical: 'https://www.rawous.com/contact',
   },
   openGraph: {
-    title: 'Partner With Rawous. | For Business',
+    title: 'Contact Rawous | Canned Water Partnerships',
     description: 'Partner with Rawous. to bring premium recyclable canned water to your café, gym, hotel, or hospitality venue.',
     siteName: 'Rawous.',
     locale: 'en_IN',
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Partner With Rawous. | For Business',
+    title: 'Contact Rawous | Canned Water Partnerships',
     description: 'Partner with Rawous. to bring premium recyclable canned water to your café, gym, hotel, or hospitality venue.',
     images: ['/assets/new-can-2.png'],
   },

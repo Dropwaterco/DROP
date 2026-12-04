@@ -8,8 +8,24 @@ import { Dumbbell, Coffee, Hotel, Briefcase, Sparkles, ShoppingBag } from 'lucid
 export const metadata: Metadata = {
   title: 'For Business | Premium Canned Water for India',
   description: 'Offer your guests a premium hydration experience. Infinitely recyclable canned water for gyms, hotels, cafés, corporate offices and events in India.',
+  keywords: ['canned water for hotels', 'canned water for gyms', 'water for cafés', 'corporate hydration India', 'Rawous partnerships'],
   alternates: {
     canonical: '/for-business',
+  },
+  openGraph: {
+    type: 'website',
+    url: 'https://www.rawous.com/for-business',
+    siteName: 'Rawous.',
+    locale: 'en_IN',
+    title: 'Canned Water for Hotels, Gyms & Cafés | Rawous.',
+    description: 'Explore Rawous canned water partnerships for hospitality, fitness studios, offices and events in India. Launching in 2027.',
+    images: ['/assets/new-can-2.png'],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Canned Water for Hotels, Gyms & Cafés | Rawous.',
+    description: 'Explore Rawous canned water partnerships for hospitality, fitness studios, offices and events in India.',
+    images: ['/assets/new-can-2.png'],
   },
 };
 

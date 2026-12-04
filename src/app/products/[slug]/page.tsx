@@ -150,15 +150,26 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!product) return {};
 
   return {
-    title: product.title,
+    title: { absolute: product.title },
+    keywords: [product.h1, 'canned water India', 'aluminium water cans', 'Rawous water'],
     description: product.metaDescription,
     alternates: {
       canonical: `/products/${slug}`,
     },
     openGraph: {
+      type: 'website',
+      url: `https://www.rawous.com/products/${slug}`,
+      siteName: 'Rawous.',
+      locale: 'en_IN',
       title: product.title,
       description: product.metaDescription,
       images: [{ url: product.img, alt: product.altText }]
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: product.title,
+      description: product.metaDescription,
+      images: [product.img],
     }
   };
 }

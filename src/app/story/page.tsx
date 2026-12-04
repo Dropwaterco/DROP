@@ -1,14 +1,14 @@
 import StoryClient from './StoryClient';
 
 export const metadata = {
-  title: { absolute: 'Our Story | Rawous.' },
-  description: 'Explore Rawous. still water, mint water, clove water and athlete hydration in premium recyclable aluminium cans.',
+  title: { absolute: 'Our Story: Canned Water in India | Rawous.' },
+  description: 'Meet Rawous, an Indian canned water brand. Discover the story behind our still and functional water range and our choice of recyclable aluminium packaging.',
   alternates: {
     canonical: '/story',
   },
   openGraph: {
-    title: 'Our Story | Rawous.',
-    description: 'Explore Rawous. still water, mint water, clove water and athlete hydration in premium recyclable aluminium cans.',
+    title: 'Our Story: Canned Water in India | Rawous.',
+    description: 'Meet Rawous, an Indian canned water brand. Discover the story behind our still and functional water range and our choice of recyclable aluminium packaging.',
     siteName: 'Rawous.',
     locale: 'en_IN',
     url: 'https://www.rawous.com/story',
@@ -16,8 +16,8 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Our Story | Rawous.',
-    description: 'Explore Rawous. still water, mint water, clove water and athlete hydration in premium recyclable aluminium cans.',
+    title: 'Our Story: Canned Water in India | Rawous.',
+    description: 'Meet Rawous, an Indian canned water brand. Discover the story behind our still and functional water range and our choice of recyclable aluminium packaging.',
   },
 };
 

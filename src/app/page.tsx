@@ -1,4 +1,5 @@
 import React from 'react';
+import type { Metadata } from 'next';
 import HeroSection from '@/components/HeroSection';
 import FeatureSplitSection from '@/components/FeatureSplitSection';
 import VariantShowcase from '@/components/VariantShowcase';
@@ -6,6 +7,10 @@ import WhyDropSection from '@/components/WhyDropSection';
 import WaitlistSection from '@/components/WaitlistSection';
 import Footer from '@/components/Footer';
 import MarqueeTicker from '@/components/MarqueeTicker';
+
+export const metadata: Metadata = {
+  alternates: { canonical: '/' },
+};
 
 export default function Home() {
   return (

@@ -1,10 +1,12 @@
 import { MetadataRoute } from 'next';
+import { PRODUCTS } from '@/lib/data/products';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://www.rawous.com';
   
   const staticRoutes = [
     { url: `${baseUrl}`, changeFrequency: 'weekly' as const, priority: 1.0 },
+    { url: `${baseUrl}/contact`, changeFrequency: 'monthly' as const, priority: 0.8 },
     { url: `${baseUrl}/story`, changeFrequency: 'monthly' as const, priority: 0.8 },
     { url: `${baseUrl}/sustainability`, changeFrequency: 'monthly' as const, priority: 0.8 },
     { url: `${baseUrl}/for-business`, changeFrequency: 'monthly' as const, priority: 0.8 },
@@ -13,12 +15,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/terms`, changeFrequency: 'yearly' as const, priority: 0.3 },
   ];
 
-  const productRoutes = [
-    { url: `${baseUrl}/products/still-water`, changeFrequency: 'weekly' as const, priority: 0.9 },
-    { url: `${baseUrl}/products/mint-water`, changeFrequency: 'weekly' as const, priority: 0.9 },
-    { url: `${baseUrl}/products/clove-water`, changeFrequency: 'weekly' as const, priority: 0.9 },
-    { url: `${baseUrl}/products/athlete-water`, changeFrequency: 'weekly' as const, priority: 0.9 },
-  ];
+  const productRoutes = PRODUCTS.map(({ slug }) => ({
+    url: `${baseUrl}/products/${slug}`,
+    changeFrequency: 'monthly' as const,
+    priority: 0.9,
+  }));
 
   const blogRoutes = [
     { url: `${baseUrl}/blog/why-aluminium-cans-alternative-to-plastic`, changeFrequency: 'monthly' as const, priority: 0.6 },
@@ -30,7 +31,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return allRoutes.map(route => ({
     url: route.url,
-    lastModified: new Date(),
     changeFrequency: route.changeFrequency,
     priority: route.priority,
   }));
