@@ -136,6 +136,7 @@ export default function HeroSection() {
             textShadow: '0 10px 30px rgba(0,0,0,0.3)'
           }}
         >
+          <span className="mb-3 block font-sans text-sm font-bold tracking-[0.2em] sm:text-base">RAWOUS</span>
           BUILDING INDIA&apos;S<br />
           PREMIUM CANNED<br />
           WATER BRAND

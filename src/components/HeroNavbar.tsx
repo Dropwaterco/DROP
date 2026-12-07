@@ -83,20 +83,30 @@ export default function HeroNavbar({ activeIndex = 0 }: HeroNavbarProps) {
             className="flex min-h-[44px] shrink-0 items-center rounded-md p-1 outline-none focus-visible:ring-2 focus-visible:ring-current"
             style={{ color: themeColor }}
           >
-            <span
-              aria-hidden="true"
-              className="block w-[132px] sm:w-[164px] aspect-[1243/188] bg-current transition-colors duration-1000"
-              style={{
-                maskImage: 'url(/assets/brand/rawous-wordmark.png)',
-                maskSize: 'contain',
-                maskPosition: 'center',
-                maskRepeat: 'no-repeat',
-                WebkitMaskImage: 'url(/assets/brand/rawous-wordmark.png)',
-                WebkitMaskSize: 'contain',
-                WebkitMaskPosition: 'center',
-                WebkitMaskRepeat: 'no-repeat',
-              }}
-            />
+            <span aria-hidden="true" className="relative mr-4 inline-flex">
+              <span
+                className="block w-[132px] sm:w-[164px] aspect-[1178/188] bg-current transition-colors duration-1000"
+                style={{
+                  // Clip the raster trademark; render it separately as a crisp vector.
+                  maskImage: 'url(/assets/brand/rawous-wordmark.png)',
+                  maskSize: '105.52% 100%',
+                  maskPosition: 'left center',
+                  maskRepeat: 'no-repeat',
+                  WebkitMaskImage: 'url(/assets/brand/rawous-wordmark.png)',
+                  WebkitMaskSize: '105.52% 100%',
+                  WebkitMaskPosition: 'left center',
+                  WebkitMaskRepeat: 'no-repeat',
+                }}
+              />
+              <svg
+                viewBox="0 0 24 12"
+                fill="currentColor"
+                className="absolute -top-0.5 left-full ml-0.5 h-[7px] w-[14px] sm:h-[8px] sm:w-[16px]"
+                focusable="false"
+              >
+                <path d="M0 0H10V2H6V12H4V2H0Z M12 12V0H15L18 6L21 0H24V12H21.5V4.5L18 10L14.5 4.5V12Z" />
+              </svg>
+            </span>
           </Link>
         </div>
         

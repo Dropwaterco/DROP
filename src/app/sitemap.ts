@@ -1,8 +1,9 @@
 import { MetadataRoute } from 'next';
+import { SITE_URL } from '@/shared/seo/site';
 import { PRODUCTS } from '@/lib/data/products';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://www.rawous.com';
+  const baseUrl = SITE_URL;
   
   const staticRoutes = [
     { url: `${baseUrl}`, changeFrequency: 'weekly' as const, priority: 1.0 },

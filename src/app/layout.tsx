@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from 'next';
+import { SITE_URL, SITE_NAME, HOME_TITLE, HOME_DESCRIPTION } from '@/shared/seo/site';
 import { Inter, Oswald, Playfair_Display, Space_Mono } from 'next/font/google';
 import './globals.css';
 import BrandTransitionNotice from '@/components/BrandTransitionNotice';
@@ -10,12 +11,12 @@ const playfair = Playfair_Display({ subsets: ['latin'], variable: '--font-serif'
 const spaceMono = Space_Mono({ weight: ['400'], subsets: ['latin'], variable: '--font-mono', display: 'swap', preload: false });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://www.rawous.com'),
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Premium Canned Water in India | Rawous.',
-    template: '%s | Rawous.',
+    default: HOME_TITLE,
+    template: '%s | Rawous',
   },
-  description: 'Discover Rawous, premium still and functional water packaged in recyclable aluminium cans. Launching in India in 2027. Join the early-access list.',
+  description: HOME_DESCRIPTION,
   keywords: ['Rawous', 'Rawous Water', 'Premium Canned Water', 'Canned Still Water', 'Aluminium Canned Water India', 'Functional Water India', 'Recyclable Water Cans', 'Athlete Hydration', 'Mint Water', 'Clove Water', 'Eco Friendly Water'],
   authors: [{ name: 'Rawous Team' }],
   creator: 'Rawous.',
@@ -28,8 +29,8 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     url: 'https://www.rawous.com',
-    siteName: 'Rawous.',
-    title: 'Premium Canned Water in India | Rawous.',
+    siteName: SITE_NAME,
+    title: HOME_TITLE,
     description: 'Premium still and functional water in recyclable aluminium cans.',
     images: [
       {
@@ -43,7 +44,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Premium Canned Water in India | Rawous.',
+    title: HOME_TITLE,
     description: 'Premium still and functional water in recyclable aluminium cans.',
     images: ['/assets/new-can-2.png'],
   },
@@ -81,9 +82,10 @@ export default function RootLayout({
               '@context': 'https://schema.org',
               '@type': 'Organization',
               '@id': 'https://www.rawous.com/#organization',
-              name: 'Rawous.',
+              name: SITE_NAME,
+              alternateName: 'Rawous Water',
               url: 'https://www.rawous.com',
-              logo: 'https://www.rawous.com/assets/new-can-2.png',
+              logo: `${SITE_URL}/icon.png`,
               email: 'contactus@rawous.com',
               description: 'An Indian premium water brand creating still and functional water in recyclable aluminium cans.',
               address: {

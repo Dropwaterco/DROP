@@ -38,7 +38,7 @@ export default function TermsPage() {
           Terms of Service
         </h1>
         <p className="text-white/40 text-sm font-medium mb-12">
-          Last updated: 6 December 2026
+          Last updated: 7 December 2026
         </p>
 
         <div className="prose prose-invert prose-sm max-w-none space-y-8 text-white/70 leading-relaxed">
@@ -93,6 +93,38 @@ export default function TermsPage() {
             <p>
               All content on this website — including text, graphics, logos, images, and software — is the property of Rawous. and is protected by intellectual property laws. You may not reproduce, distribute, or create derivative works without our written consent.
             </p>
+          </section>
+
+          <section id="trademark-verification" className="scroll-mt-24 rounded-2xl border border-[#C9A84C]/30 bg-[#C9A84C]/5 p-6">
+            <h2 className="text-white text-lg font-black uppercase tracking-wider mb-3">Rawous™ Trademark Application and Verification</h2>
+            <p>
+              Rawous™ is our brand name. For verification of our trademark application, search application number{' '}
+              <strong className="text-white">8152748</strong> on the official IP India website. The supporting Trade Marks Registry receipt records a TM-A application in{' '}
+              <strong className="text-white">Class 32</strong>, filed on{' '}
+              <strong className="text-white">30 November 2026</strong>, with{' '}
+              <strong className="text-white">Sujal Vaiju Patil</strong> named as proprietor.
+            </p>
+            <p className="mt-3">
+              The document below is a filing and payment receipt, not a trademark registration certificate. It does not display the mark name or confirm that registration has been granted. Please check the official registry record for the mark details and latest application status.
+            </p>
+            <div className="mt-4 flex flex-col items-start gap-3">
+              <a
+                href="https://www.ipindia.gov.in/pages/trade-marks/track/application-status"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#C9A84C] underline underline-offset-4 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C9A84C]"
+              >
+                Verify application 8152748 on IPIndia.gov.in (opens in a new tab)
+              </a>
+              <a
+                href="/documents/rawous-trademark-application-receipt.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#C9A84C] underline underline-offset-4 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C9A84C]"
+              >
+                View the trademark application receipt (PDF, opens in a new tab)
+              </a>
+            </div>
           </section>
 
           <section>
