@@ -37,3 +37,9 @@ export class BadRequestError extends ApplicationError {
     super(message, ErrorCode.BAD_REQUEST, 400);
   }
 }
+
+export class ServiceUnavailableError extends ApplicationError {
+  constructor(message = 'Service temporarily unavailable. Please try again shortly.') {
+    super(message, ErrorCode.SERVICE_UNAVAILABLE, 503);
+  }
+}

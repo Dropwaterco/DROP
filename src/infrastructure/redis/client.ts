@@ -1,24 +1,21 @@
 import Redis from 'ioredis';
 import { env } from '@/shared/config/env';
 
-let redis: Redis | null = null;
+const state = globalThis as typeof globalThis & { rateLimitRedis?: Redis };
 
-if (env.REDIS_URL) {
-  try {
-    redis = new Redis(env.REDIS_URL, {
-      maxRetriesPerRequest: 3,
-      connectTimeout: 5000,
-      lazyConnect: true, // Don't block startup if redis is offline
+export function getRedisClient(): Redis | null {
+  if (!env.REDIS_URL) return null;
+  if (!state.rateLimitRedis || state.rateLimitRedis.status === 'end') {
+    state.rateLimitRedis = new Redis(env.REDIS_URL, {
+      maxRetriesPerRequest: 1,
+      connectTimeout: 3000,
+      commandTimeout: 4000,
+      lazyConnect: true,
+      retryStrategy: times => times <= 2 ? 200 : null,
     });
-    
-    redis.on('error', (err) => {
-      console.warn('⚠️ Redis Connection Error:', err.message);
+    state.rateLimitRedis.on('error', () => {
+      console.warn('Rate limit Redis connection unavailable.');
     });
-  } catch (error) {
-    console.warn('⚠️ Failed to initialize ioredis Client:', error);
   }
-} else {
-  console.info('ℹ️ Redis URL not provided. Rate limiting will fallback to in-memory mode.');
+  return state.rateLimitRedis;
 }
-
-export { redis };

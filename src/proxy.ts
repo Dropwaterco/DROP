@@ -1,8 +1,9 @@
+import { isAllowedRequestOrigin } from '@/shared/http/request-origin';
 import { NextResponse, type NextRequest } from 'next/server';
 
 /**
- * Security middleware for DROP website.
- * Handles CSRF origin validation, request size limits, and suspicious header blocking.
+ * Security middleware for Rawous website.
+ * Validates browser origins for mutating API requests. Security headers live in next.config.ts.
  */
 
 const ALLOWED_ORIGINS = new Set([
@@ -22,41 +23,12 @@ export function proxy(request: NextRequest) {
     const origin = request.headers.get('origin');
     const referer = request.headers.get('referer');
 
-    // In production, enforce origin check
-    if (process.env.NODE_ENV === 'production') {
-      if (!origin || !ALLOWED_ORIGINS.has(origin)) {
-        // Fallback: check referer
-        const refererOrigin = referer ? new URL(referer).origin : null;
-        if (!refererOrigin || !ALLOWED_ORIGINS.has(refererOrigin)) {
-          return NextResponse.json(
-            { error: 'Forbidden: Invalid request origin.' },
-            { status: 403 }
-          );
-        }
-      }
+    if (process.env.NODE_ENV === 'production' && !isAllowedRequestOrigin(origin, referer, ALLOWED_ORIGINS)) {
+      return NextResponse.json({ error: 'Forbidden: Invalid request origin.' }, { status: 403 });
     }
   }
 
-  // 2. Block requests with suspicious or oversized headers
-  const userAgent = request.headers.get('user-agent') || '';
-  if (pathname.startsWith('/api/') && !userAgent) {
-    return NextResponse.json(
-      { error: 'Forbidden.' },
-      { status: 403 }
-    );
-  }
-
-  // 3. Add security headers to all responses
-  const response = NextResponse.next();
-
-  // Prevent MIME type sniffing
-  response.headers.set('X-Content-Type-Options', 'nosniff');
-  // Prevent clickjacking
-  response.headers.set('X-Frame-Options', 'DENY');
-  // Control referrer info
-  response.headers.set('Referrer-Policy', 'strict-origin-when-cross-origin');
-
-  return response;
+  return NextResponse.next();
 }
 
 export const config = {

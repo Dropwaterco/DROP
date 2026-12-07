@@ -1,4 +1,4 @@
-import clientPromise from '@/lib/mongodb';
+import { getDatabase } from '@/infrastructure/database/mongodb';
 import { ObjectId, type Collection, type WithId } from 'mongodb';
 import { ConsumerLeadRecord, CreateLeadDto } from './waitlist.types';
 
@@ -6,8 +6,8 @@ type ConsumerLeadDocument = Omit<ConsumerLeadRecord, 'id'> & { id?: string };
 
 export class WaitlistRepository {
   private async getCollection(): Promise<Collection<ConsumerLeadDocument>> {
-    const client = await clientPromise;
-    return client.db('Drop').collection<ConsumerLeadDocument>('waitlist');
+    const database = await getDatabase();
+    return database.collection<ConsumerLeadDocument>('waitlist');
   }
 
   private toRecord(document: WithId<ConsumerLeadDocument>): ConsumerLeadRecord {

@@ -4,6 +4,11 @@ import { notificationService } from '../notifications/notification.service';
 import { MongoServerError } from 'mongodb';
 
 export class WaitlistService {
+  constructor(
+    private readonly repository: Pick<typeof waitlistRepository, 'findByEmail' | 'create'> = waitlistRepository,
+    private readonly notifications: Pick<typeof notificationService, 'sendConsumerWaitlistConfirmation'> = notificationService,
+  ) {}
+
   /**
    * Register a consumer on the waitlist
    * Returns the lead record and a boolean indicating if it was a new registration
@@ -11,7 +16,7 @@ export class WaitlistService {
   public async register(
     dto: CreateLeadDto
   ): Promise<{ lead: ConsumerLeadRecord; isNew: boolean }> {
-    const existing = await waitlistRepository.findByEmail(dto.email);
+    const existing = await this.repository.findByEmail(dto.email);
     
     if (existing) {
       // If it exists, return it with isNew: false
@@ -19,14 +24,14 @@ export class WaitlistService {
     }
 
     try {
-      const lead = await waitlistRepository.create(dto);
+      const lead = await this.repository.create(dto);
       
-      // Async trigger confirmation email without blocking the response
-      notificationService.sendConsumerWaitlistConfirmation({
+      // Complete notification attempts before the serverless request can finish.
+      await this.notifications.sendConsumerWaitlistConfirmation({
         email: lead.email,
         name: lead.name || undefined,
       }).catch((err) => {
-        console.error('⚠️ Failed to send waitlist confirmation email:', err.message);
+        console.error('⚠️ Failed to send waitlist confirmation email:', err instanceof Error ? err.name : 'Unknown error');
       });
 
       return { lead, isNew: true };
@@ -36,7 +41,7 @@ export class WaitlistService {
         error instanceof MongoServerError &&
         error.code === 11000
       ) {
-        const raceConditionLead = await waitlistRepository.findByEmail(dto.email);
+        const raceConditionLead = await this.repository.findByEmail(dto.email);
         if (raceConditionLead) {
           return { lead: raceConditionLead, isNew: false };
         }

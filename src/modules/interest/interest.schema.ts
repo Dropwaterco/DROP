@@ -1,14 +1,13 @@
+import { emailField, honeypotField, campaignFields } from '@/shared/validation/lead-fields';
 import { z } from 'zod';
 
 export const interestInputSchema = z.object({
-  email: z.string().trim().email('Valid email is required.').max(150, 'Email is too long.'),
+  email: emailField,
   leadSource: z.string().trim().max(100).default('footer_interest'),
-  utmSource: z.string().trim().max(100).optional().nullable(),
-  utmMedium: z.string().trim().max(100).optional().nullable(),
-  utmCampaign: z.string().trim().max(100).optional().nullable(),
+  ...campaignFields,
   
   // Honeypot field for bot protection (should be empty in valid requests)
-  website: z.string().max(100).optional().nullable(),
+  website: honeypotField,
 });
 
 export type InterestInput = z.infer<typeof interestInputSchema>;

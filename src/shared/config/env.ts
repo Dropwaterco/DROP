@@ -1,48 +1,27 @@
 import { z } from 'zod';
 
-const envSchema = z.object({
+// Validate configured values; never silently substitute another environment.
+export const envSchema = z.object({
   NODE_ENV: z.enum(['development', 'test', 'production']).default('development'),
-  DATABASE_URL: z.string().url().default('postgresql://postgres:postgres@localhost:5432/drop'),
-  REDIS_URL: z.string().url().optional(),
-  
-  // SMTP Email Config (Optional, falls back to Mock in Dev)
-  SMTP_HOST: z.string().optional(),
-  SMTP_PORT: z.coerce.number().optional(),
-  SMTP_USER: z.string().optional(),
-  SMTP_PASS: z.string().optional(),
+  MONGODB_URI: z.string().trim().regex(/^mongodb(?:\+srv)?:\/\//).optional(),
+  MONGODB_DATABASE: z.string().trim().min(1).default('Drop'),
+  REDIS_URL: z.string().url().regex(/^rediss?:\/\//).optional(),
+  SMTP_HOST: z.string().min(1).optional(),
+  SMTP_PORT: z.coerce.number().int().min(1).max(65535).default(587),
+  SMTP_USER: z.string().min(1).optional(),
+  SMTP_PASS: z.string().min(1).optional(),
   SMTP_FROM: z.string().email().default('no-reply@rawous.com'),
-  
-  // Notification recipient
   TEAM_EMAIL: z.string().email().default('contactus@rawous.com'),
+}).superRefine((value, context) => {
+  const smtp = [value.SMTP_HOST, value.SMTP_USER, value.SMTP_PASS];
+  if (smtp.some(Boolean) && !smtp.every(Boolean)) {
+    context.addIssue({ code: 'custom', message: 'Configure SMTP_HOST, SMTP_USER and SMTP_PASS together.', path: ['SMTP_HOST'] });
+  }
 });
 
-let env: z.infer<typeof envSchema>;
-
-try {
-  env = envSchema.parse({
-    NODE_ENV: process.env.NODE_ENV,
-    DATABASE_URL: process.env.DATABASE_URL,
-    REDIS_URL: process.env.REDIS_URL,
-    SMTP_HOST: process.env.SMTP_HOST,
-    SMTP_PORT: process.env.SMTP_PORT,
-    SMTP_USER: process.env.SMTP_USER,
-    SMTP_PASS: process.env.SMTP_PASS,
-    SMTP_FROM: process.env.SMTP_FROM,
-    TEAM_EMAIL: process.env.TEAM_EMAIL,
-  });
-} catch (error) {
-  if (error instanceof z.ZodError) {
-    console.error('❌ Invalid environment variables:', error.format());
-  } else {
-    console.error('❌ Failed to parse environment variables:', error);
-  }
-  // Standard fallback for build steps to prevent crash
-  env = envSchema.parse({
-    NODE_ENV: 'production',
-    DATABASE_URL: 'postgresql://postgres:postgres@localhost:5432/drop',
-    SMTP_FROM: 'no-reply@rawous.com',
-    TEAM_EMAIL: 'contactus@rawous.com',
-  });
+const parsed = envSchema.safeParse(process.env);
+if (!parsed.success) {
+  // Report field names only: Zod input values may contain credentials.
+  throw new Error(`Invalid environment configuration: ${parsed.error.issues.map(issue => issue.path.join('.')).join(', ')}`);
 }
-
-export { env };
+export const env = parsed.data;

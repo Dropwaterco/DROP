@@ -1,4 +1,4 @@
-import clientPromise from '@/lib/mongodb';
+import { getDatabase } from '@/infrastructure/database/mongodb';
 import type { Collection, WithId } from 'mongodb';
 import { BusinessEnquiryRecord, CreateBusinessEnquiryDto } from './business-enquiry.types';
 
@@ -6,8 +6,8 @@ type BusinessEnquiryDocument = Omit<BusinessEnquiryRecord, 'id'> & { id?: string
 
 export class BusinessEnquiryRepository {
   private async getCollection(): Promise<Collection<BusinessEnquiryDocument>> {
-    const client = await clientPromise;
-    return client.db('Drop').collection<BusinessEnquiryDocument>('b2b_leads');
+    const database = await getDatabase();
+    return database.collection<BusinessEnquiryDocument>('b2b_leads');
   }
 
   private toRecord(document: WithId<BusinessEnquiryDocument>): BusinessEnquiryRecord {

@@ -31,7 +31,6 @@ dist-ssr
 .env.development
 .env.production
 .env.test
-.env.example
 *.pem
 *.cert
 *.key
@@ -43,3 +42,9 @@ firebase-adminsdk.json
 service-account*.json
 *.sqlite
 *.db
+
+# Local tooling and generated files
+*.tsbuildinfo
+venv/
+__pycache__/
+artifacts/

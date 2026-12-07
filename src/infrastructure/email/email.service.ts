@@ -1,67 +1,34 @@
-import { EmailProvider, SendEmailPayload } from './email.provider';
+import nodemailer, { type Transporter } from 'nodemailer';
+import type { EmailProvider, SendEmailPayload } from './email.provider';
 import { env } from '@/shared/config/env';
 
-// Mock Email Provider that logs locally (development/test fallback)
-class MockEmailProvider implements EmailProvider {
-  async send(payload: SendEmailPayload): Promise<void> {
-    console.info('========================================');
-    console.info(`📬 [MOCK EMAIL SENT]`);
-    console.info(`To: ${payload.to}`);
-    console.info(`Subject: ${payload.subject}`);
-    console.info(`HTML Content length: ${payload.html.length} chars`);
-    console.info('========================================');
+class DevelopmentEmailProvider implements EmailProvider {
+  async send(): Promise<void> {
+    console.info('Development email skipped. Configure SMTP to deliver notifications.');
   }
 }
 
-// SMTP Provider (lazy initialized if nodemailer is installed and configured)
-class SmtpEmailProvider implements EmailProvider {
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  private transporter: any = null;
+export class SmtpEmailProvider implements EmailProvider {
+  private transporter?: Transporter;
 
-  constructor() {
-    this.init();
-  }
-
-  private async init() {
+  async send(payload: SendEmailPayload): Promise<void> {
     if (!env.SMTP_HOST || !env.SMTP_USER || !env.SMTP_PASS) {
-      return;
+      throw new Error('SMTP configuration is required to deliver email.');
     }
-    try {
-      // Lazy import nodemailer so it's not a hard build dependency if not needed
-      const nodemailer = await import('nodemailer');
-      this.transporter = nodemailer.createTransport({
-        host: env.SMTP_HOST,
-        port: env.SMTP_PORT || 587,
-        secure: env.SMTP_PORT === 465,
-        auth: {
-          user: env.SMTP_USER,
-          pass: env.SMTP_PASS,
-        },
-      });
-    } catch (err) {
-      console.warn('⚠️ Failed to initialize nodemailer SMTP transport:', err);
-    }
-  }
-
-  async send(payload: SendEmailPayload): Promise<void> {
-    if (!this.transporter) {
-      // Fallback to console log if SMTP is misconfigured or nodemailer import fails
-      console.warn('⚠️ SMTP Transporter not initialized. Logging email content instead:');
-      console.info(`To: ${payload.to} | Subject: ${payload.subject}`);
-      return;
-    }
-
-    await this.transporter.sendMail({
-      from: env.SMTP_FROM,
-      to: payload.to,
-      subject: payload.subject,
-      html: payload.html,
+    // Synchronous transport creation avoids racing the first send against init.
+    this.transporter ??= nodemailer.createTransport({
+      host: env.SMTP_HOST,
+      port: env.SMTP_PORT,
+      secure: env.SMTP_PORT === 465,
+      auth: { user: env.SMTP_USER, pass: env.SMTP_PASS },
+      connectionTimeout: 5000,
+      greetingTimeout: 5000,
+      socketTimeout: 10000,
     });
+    await this.transporter.sendMail({ from: env.SMTP_FROM, ...payload });
   }
 }
 
-// Export active provider based on environment config
-const hasSmtpConfig = !!(env.SMTP_HOST && env.SMTP_USER && env.SMTP_PASS);
-export const emailService: EmailProvider = hasSmtpConfig
+export const emailService: EmailProvider = env.SMTP_HOST || env.NODE_ENV === 'production'
   ? new SmtpEmailProvider()
-  : new MockEmailProvider();
+  : new DevelopmentEmailProvider();

@@ -32,7 +32,7 @@ export function sendSuccess<T = unknown>(
 }
 
 export function sendError(
-  error: Error | ApplicationError,
+  error: unknown,
   requestId: string
 ): NextResponse<ApiResponse<never>> {
   let statusCode = 500;
@@ -47,7 +47,7 @@ export function sendError(
     fields = error.fields;
   } else {
     // Log unexpected errors safely
-    console.error(`[Request ${requestId}] Unhandled Error:`, error.message);
+    console.error(`[Request ${requestId}] Unhandled Error:`, error instanceof Error ? error.name : 'Unknown error');
   }
 
   return NextResponse.json(

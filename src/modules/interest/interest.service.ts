@@ -4,6 +4,11 @@ import { notificationService } from '../notifications/notification.service';
 import { MongoServerError } from 'mongodb';
 
 export class InterestService {
+  constructor(
+    private readonly repository: Pick<typeof waitlistRepository, 'findByEmail' | 'create' | 'update'> = waitlistRepository,
+    private readonly notifications: Pick<typeof notificationService, 'sendConsumerWaitlistConfirmation'> = notificationService,
+  ) {}
+
   /**
    * Express interest via single email input
    * Updates an existing lead source rather than creating duplicates
@@ -11,11 +16,11 @@ export class InterestService {
   public async expressInterest(
     dto: CreateInterestDto
   ): Promise<{ lead: InterestRecord; isNew: boolean }> {
-    const existing = await waitlistRepository.findByEmail(dto.email);
+    const existing = await this.repository.findByEmail(dto.email);
 
     if (existing) {
       // Update existing lead source if needed, or keep it, and return isNew: false
-      const updated = await waitlistRepository.update(existing.id, {
+      const updated = await this.repository.update(existing.id, {
         leadSource: dto.leadSource,
         utmSource: dto.utmSource || existing.utmSource,
         utmMedium: dto.utmMedium || existing.utmMedium,
@@ -25,14 +30,14 @@ export class InterestService {
     }
 
     try {
-      const lead = await waitlistRepository.create(dto);
+      const lead = await this.repository.create(dto);
       
-      // Async trigger confirmation email
-      notificationService.sendConsumerWaitlistConfirmation({
+      // Complete the notification attempt within the request lifetime.
+      await this.notifications.sendConsumerWaitlistConfirmation({
         email: lead.email,
         name: undefined,
       }).catch((err) => {
-        console.error('⚠️ Failed to send interest confirmation email:', err.message);
+        console.error('⚠️ Failed to send interest confirmation email:', err instanceof Error ? err.name : 'Unknown error');
       });
 
       return { lead, isNew: true };
@@ -42,7 +47,7 @@ export class InterestService {
         error instanceof MongoServerError &&
         error.code === 11000
       ) {
-        const raceConditionLead = await waitlistRepository.findByEmail(dto.email);
+        const raceConditionLead = await this.repository.findByEmail(dto.email);
         if (raceConditionLead) {
           return { lead: raceConditionLead, isNew: false };
         }
