@@ -77,9 +77,27 @@ export default function HeroNavbar({ activeIndex = 0 }: HeroNavbarProps) {
               </svg>
             </Link>
           )}
-          <div className="font-bold text-xl sm:text-2xl tracking-tight transition-colors duration-1000" style={{ color: themeColor }}>
-            <Link href="/" className="outline-none focus:ring-2 focus:ring-white rounded-md font-black block p-1">Rawous.</Link>
-          </div>
+          <Link
+            href="/"
+            aria-label="Rawous home"
+            className="flex min-h-[44px] shrink-0 items-center rounded-md p-1 outline-none focus-visible:ring-2 focus-visible:ring-current"
+            style={{ color: themeColor }}
+          >
+            <span
+              aria-hidden="true"
+              className="block w-[132px] sm:w-[164px] aspect-[1243/188] bg-current transition-colors duration-1000"
+              style={{
+                maskImage: 'url(/assets/brand/rawous-wordmark.png)',
+                maskSize: 'contain',
+                maskPosition: 'center',
+                maskRepeat: 'no-repeat',
+                WebkitMaskImage: 'url(/assets/brand/rawous-wordmark.png)',
+                WebkitMaskSize: 'contain',
+                WebkitMaskPosition: 'center',
+                WebkitMaskRepeat: 'no-repeat',
+              }}
+            />
+          </Link>
         </div>
         
         {/* Center: Toggle-like Nav */}

@@ -42,10 +42,10 @@ export default function Footer({ theme = "default" }: FooterProps) {
           <div className="flex flex-col space-y-4">
             <Link href="/" className="inline-block focus:outline-none focus:ring-2 focus:ring-[#8b5cf6] rounded-sm max-w-max p-1 -ml-1">
               <h2 
-                className={`text-5xl font-black tracking-tighter ${titleText}`}
+                className={`inline-flex items-start whitespace-nowrap text-5xl font-black tracking-tighter ${titleText}`}
                 style={{ fontFamily: '"Anton", "Bebas Neue", "Druk Condensed", Impact, sans-serif' }}
               >
-                Rawous.
+                Rawous.<sup className="ml-0.5 mt-0.5 text-sm font-bold leading-none tracking-normal" style={{ fontFamily: 'var(--font-body), sans-serif' }}>™</sup>
               </h2>
             </Link>
             <p className={`text-sm leading-relaxed font-medium max-w-xs ${descText}`}>
@@ -156,7 +156,7 @@ export default function Footer({ theme = "default" }: FooterProps) {
       </div>
 
       <div className="relative z-10 flex aspect-[19/5] lg:aspect-auto lg:h-[30rem] lg:-mt-20 lg:-mb-24">
-        <TextHoverEffect text="Rawous." className="z-50" />
+        <TextHoverEffect text="Rawous.™" className="z-50" />
       </div>
 
       <FooterBackgroundGradient theme={theme} />
