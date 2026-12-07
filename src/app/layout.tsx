@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import { Inter, Oswald, Playfair_Display, Space_Mono } from 'next/font/google';
 import './globals.css';
+import BrandTransitionNotice from '@/components/BrandTransitionNotice';
 
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-body', display: 'swap' });
@@ -105,6 +106,7 @@ export default function RootLayout({
       </head>
       <body className="antialiased overflow-x-hidden w-full max-w-[100vw]">
           {children}
+          <BrandTransitionNotice />
       </body>
     </html>
   );

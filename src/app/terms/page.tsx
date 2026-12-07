@@ -38,7 +38,7 @@ export default function TermsPage() {
           Terms of Service
         </h1>
         <p className="text-white/40 text-sm font-medium mb-12">
-          Last updated: 14 October 2026
+          Last updated: 6 December 2026
         </p>
 
         <div className="prose prose-invert prose-sm max-w-none space-y-8 text-white/70 leading-relaxed">
@@ -53,6 +53,16 @@ export default function TermsPage() {
             <h2 className="text-white text-lg font-black uppercase tracking-wider mb-3">2. Description of Service</h2>
             <p>
               Rawous. is a premium canned water brand. Our website provides information about our products, lets individuals join our launch waitlist, and lets businesses submit wholesale enquiries through the forms below the product section. You do not need to create an account to browse our products or submit either form. Rawous. has not yet launched commercially; all product references are pre-launch.
+            </p>
+          </section>
+
+          <section id="product-design" className="scroll-mt-24 rounded-2xl border border-[#C9A84C]/30 bg-[#C9A84C]/5 p-6">
+            <h2 className="text-white text-lg font-black uppercase tracking-wider mb-3">Product Design and Brand Transition</h2>
+            <p>
+              We are transitioning our brand from DROP to Rawous and redesigning our product packaging. Images, videos, renders, and other previews on this website may still show DROP-branded cans or earlier product designs. These previews are illustrative and do not represent the final Rawous-branded product or packaging that will be commercially released.
+            </p>
+            <p className="mt-3">
+              The products shown under the DROP name are not the final designs intended for commercial sale. Final Rawous branding, artwork, packaging, and product details will be confirmed before commercial release. Please refer to the final product information made available at launch before making a purchase decision.
             </p>
           </section>
 

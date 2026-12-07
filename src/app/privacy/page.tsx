@@ -4,7 +4,7 @@ import Footer from '@/components/Footer';
 
 export const metadata: Metadata = {
   title: 'Privacy Policy',
-  description: 'Privacy Policy for Rawous. — how we collect, use, and protect your personal data.',
+  description: 'Privacy Policy for Rawous — how we collect, use, and protect your personal data.',
   alternates: {
     canonical: '/privacy',
   },
@@ -38,10 +38,13 @@ export default function PrivacyPage() {
           Privacy Policy
         </h1>
         <p className="text-white/40 text-sm font-medium mb-12">
-          Last updated: 14 October 2026
+          Last updated: 6 December 2026
         </p>
 
         <div className="prose prose-invert prose-sm max-w-none space-y-8 text-white/70 leading-relaxed">
+          <p>
+            Rawous respects your privacy. This policy explains how Rawous collects, uses, and handles personal information when you visit our website, join our waitlist, or contact us about business partnerships.
+          </p>
           <section>
             <h2 className="text-white text-lg font-black uppercase tracking-wider mb-3">1. Information We Collect</h2>
             <p>
@@ -49,19 +52,23 @@ export default function PrivacyPage() {
             </p>
             <ul className="list-disc pl-6 space-y-1 mt-2">
               <li>Name and email address (provided during waitlist signup)</li>
-              <li>City and where you would drink Rawous. (optional waitlist fields)</li>
+              <li>City and where you would drink Rawous (optional waitlist fields)</li>
               <li>Business name, contact name, work email address, and business type (business enquiry fields)</li>
-              <li>Phone number and estimated monthly volume (optional business enquiry fields)</li>
+              <li>Phone number, city, estimated monthly volume, and message (optional business enquiry fields)</li>
             </ul>
+            <p className="mt-2">
+              We also process submission source and campaign details when provided, and IP addresses for API security and rate-limiting.
+            </p>
           </section>
 
           <section>
             <h2 className="text-white text-lg font-black uppercase tracking-wider mb-3">2. How We Use Your Information</h2>
             <p>We use the information we collect to:</p>
             <ul className="list-disc pl-6 space-y-1 mt-2">
-              <li>Process and manage waitlist registrations</li>
+              <li>Process and manage waitlist registrations and send confirmation emails</li>
               <li>Send product launch announcements and updates (you can unsubscribe at any time)</li>
-              <li>Respond to B2B enquiries and partnership requests</li>
+              <li>Respond to B2B enquiries and partnership requests and send receipt confirmations</li>
+              <li>Protect our forms and APIs against spam and abuse</li>
               <li>Comply with legal obligations</li>
             </ul>
           </section>
@@ -80,16 +87,17 @@ export default function PrivacyPage() {
               <li>Vercel for website hosting and deployment</li>
               <li>MongoDB Atlas for secure database storage</li>
               <li>Upstash Redis for security rate-limiting</li>
+              <li>Our configured email service provider to deliver waitlist and business enquiry confirmations</li>
             </ul>
             <p className="mt-2 text-[#C9A84C] font-bold">
-              We do not sell or share your personal data with third parties. We do not use any third-party marketing or tracking SDKs.
+              We do not sell your personal data. We use service providers to process information needed for hosting, storage, security, and email delivery. We do not use third-party marketing or tracking SDKs.
             </p>
           </section>
 
           <section>
             <h2 className="text-white text-lg font-black uppercase tracking-wider mb-3">5. Cookies</h2>
             <p>
-              We do not use any third-party tracking cookies or marketing cookies. Any cookies used are strictly essential for website functionality and security rate-limiting.
+              We do not use any third-party tracking cookies or marketing cookies. Security rate-limiting is handled on the server using request information, including IP addresses.
             </p>
           </section>
 

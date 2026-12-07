@@ -30,7 +30,7 @@ const consumerConfig: LeadFormConfig = {
     { name: 'name', label: 'Name', type: 'text', required: true, placeholder: 'Your name' },
     { name: 'email', label: 'Email', type: 'email', required: true, placeholder: 'you@email.com' },
     { name: 'city', label: 'City', type: 'text', placeholder: 'Mumbai, Delhi, Bangalore...' },
-    { name: 'drinkContext', label: 'Where would you drink Rawous.?', type: 'select', options: DRINK_OPTIONS }
+    { name: 'drinkContext', label: 'Where would you drink Rawous?', type: 'select', options: DRINK_OPTIONS }
   ]
 };
 
